@@ -1,0 +1,39 @@
+Some commands take a Discord permission as argument. Here is the list of permissions recognized by said commands. If the permission has space in it, don't forget to wrap it around quotation marks.
+
+- Add Reactions
+- Administrator
+- Attach Files
+- Ban Members
+- Change Nickname
+- Connect
+- Create Invite
+- Create Private Threads
+- Deafen Members
+- Embed Links
+- Kick Members
+- Manage Channels
+- Manage Emojis
+- Manage Messages
+- Manage Nicknames
+- Manage Roles
+- Manage Server
+- Manage Threads
+- Manage Webhooks
+- Mention Everyone
+- Move Members
+- Mute Members
+- None
+- Priority Speaker
+- Read Message History
+- Send Messages
+- Send Messages In Threads
+- Send TTS Messages
+- Speak
+- Start Embedded Activities
+- Stream
+- Use Application Commands
+- Use External Emojis
+- Use External Stickers
+- View Audit Log
+- View Channels
+- Voice Detection
