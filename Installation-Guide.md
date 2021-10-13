@@ -131,10 +131,10 @@ database:
 [DeveloperScope]: https://i.imgur.com/YC1ipBl.png
 [DeveloperPermissions]: https://i.imgur.com/BnUbEx1.png
 [DeveloperInvite]: https://i.imgur.com/ZPYeEsm.png
-[Releases]: https://github.com/Kaoticz/AkkoBot/releases
+[Releases]: ../../releases
 [DevPortal]: https://discord.com/developers/applications
 [HowToIdMention]: https://i.imgur.com/hbeSkXk.gif
 [DevModeOption]: https://i.imgur.com/BtCSdqe.png
 [CopyIdOption]: https://i.imgur.com/tpyPaOr.png
-[PostgreSQL-Guide]: ../wiki/PostgreSQL-Installation
-[Source-Guide]: ../wiki/Installing-From-Source
+[PostgreSQL-Guide]: ../PostgreSQL-Installation
+[Source-Guide]: ../Installing-From-Source
