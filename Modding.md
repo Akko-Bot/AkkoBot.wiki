@@ -98,7 +98,7 @@ This is a common concept in dependency injection. The lifetime of a service dete
 | Transient | A new instance is always created, no matter what.                      | Yes                    |
 
 ### ICogSetup
-Command modules have their dependencies automatically resolved through dependency injection, but sometimes your cogs will require better integration with Akko's inner workings, whether because they need to define and resolve services on their own or because they need to register things at startup. To address that, Akko exposes the `ICogSetup` interface so cogs can define what needs to be done for them to work. Akko then scans the cogs for classes that implement this interface and perform the actions defined in them.
+Command modules have their dependencies automatically resolved through dependency injection, but sometimes your cogs will require better integration with Akko's inner workings. To address that, Akko exposes the `ICogSetup` interface so cogs can define what needs to be done for them to work. Akko then scans the cogs for classes that implement this interface and perform the actions defined in them.
 
 Create a class and implement the `ICogSetup` interface. The class itself doesn't need to be public, but it **must contain a default public constructor**) Let's go through each of its members.
 
