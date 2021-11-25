@@ -51,18 +51,65 @@ namespace TestCog
 ![The command in use][Cog-Command]
 
 ## Advanced Topics
+### Service Registration
+As you begin to write more complex commands, you'll find that you need a way to get data in and out of them. Although you could use static classes to accomplish this, the preferred way of doing it would be through [dependency injection][Dependency-Injection].
+
+Akko uses `Microsoft.Extensions.DependencyInjection` for this, so you don't need to worry about setting up a DI system yourself. Registering your services is really easy, you only need to apply the `CommandServiceAttribute` attribute to your service class.
+
+```cs
+[CommandService(ServiceLifetime.Singleton)]
+public class MyService { }
+```
+
+Then the service can be injected on classes that need it.
+
+```cs
+public class SomeClass
+{
+    private readonly MyService _service;
+	
+    public SomeClass(MyService service)
+    {
+        _service = service
+    }
+
+    // Do stuff
+}
+```
+
+If you want to register your service under a specific interface or parent class, you can define it in the generic parameter.
+
+```cs
+[CommandService<IMyService>(ServiceLifetime.Singleton)]
+public class MyService : IMyService { }
+```
+
+Just make sure your service actually implements/inherits the type in the generic parameter, otherwise you're going to get an exception at startup.
+
+If you want to learn more, check out the guidelines [here][DI-Guidelines].
+
+#### Service Lifetime
+This is a common concept in dependency injection. The lifetime of a service determines how often your service is going to be instantiated. The available types are:
+
+| Type      | Description                                                            | Requires IServiceScope |
+|:----------|:-----------------------------------------------------------------------|:-----------------------|
+| Singleton | Is instantiated once and is reused throughout the program's lifetime.  | No                     |
+| Scoped    | Is instantiated once for every request and reused within that request. | Yes                    |
+| Transient | A new instance is always created, no matter what.                      | Yes                    |
+
 ### ICogSetup
 Command modules have their dependencies automatically resolved through dependency injection, but sometimes your cogs will require better integration with Akko's inner workings, whether because they need to define and resolve services on their own or because they need to register things at startup. To address that, Akko exposes the `ICogSetup` interface so cogs can define what needs to be done for them to work. Akko then scans the cogs for classes that implement this interface and perform the actions defined in them.
 
-- Create a class and implement `ICogSetup`. The class itself doesn't need to be public, but it **must contain a default public constructor**) Let's go through each of its members.
-	- **Name**: defines the name of the cog. It's not important for registration.
-	- **Author**: defines the author of the cog. It's not important for registration.
-	- **LocalizationDirectory**: defines the local path of the directory Akko should look for localization files of the cog, if they exist. This registers the response strings in those files into the `ILocalizer` in the DI container. If the cog doesn't use localization files, leave it as `null` or `string.Empty`.
-	- **RegisterServices**: use this method to add your own services to the DI container. If the cog doesn't have services of its own, leave the method empty.
-	- **RegisterSlashCommands**: use this method to add slash commands to Akko or subscribe your own methods to Discord's websocket events related to interactivity. If the cog doesn't have slash commands, leave the method empty.
-	- **RegisterArgumentConverters**: use this method to add argument converters to the command handler. Argument converters enable custom types to be used directly from command methods. Refer to [DSharpPlus' documentation][Dsp-Arguments] for more information. If the cog doesn't have any argument converter, leave the method empty.
-	- **RegisterCallbacks**: use this method to subscribe your own methods to Discord's websocket events. If the cog doesn't use events, leave the method empty.
-	- **RegisterComponentResponses**: use this method to register controllers for slash commands. Akko's default interaction handler only responds to components whose ID are suffixed with `_update` or `_end`. Refer to [DSharpPlus' documentation][Dsp-Components] for more information on how message components work. If the cog doesn't need controllers for interactive messages, leave the method empty.
+Create a class and implement the `ICogSetup` interface. The class itself doesn't need to be public, but it **must contain a default public constructor**) Let's go through each of its members.
+
+| Member                     | Description                                                                                                                                                                                                                                                                                                                          |
+|:---------------------------|:-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| Name                       | Defines the name of the cog. It’s not important for registration.                                                                                                                                                                                                                                                                    |
+| Author                     | Defines the author of the cog. It's not important for registration.                                                                                                                                                                                                                                                                  |
+| LocalizationDirectory      | Defines the local path of the directory Akko should look for localization files of the cog, if they exist. This registers the response strings in those files into the `ILocalizer` in the DI container. If the cog doesn't use localization files, leave it as `null` or `string.Empty`.                                            |
+| RegisterServices           | Use this method to add your own services to the DI container, specifically those that require a factory method or a concrete implementation of it. If the service doesn't require either of these, apply the `CommandServiceAttribute` attribute to it instead. If the cog doesn't have services of its own, leave the method empty. |
+| RegisterSlashCommands      | Use this method to add slash commands to Akko or subscribe your own methods related to interactivity to Discord's websocket events. If the cog doesn't have either, leave the method empty.                                                                                                                                          |
+| RegisterArgumentConverters | Use this method to add argument converters to the command handler. Argument converters enable custom types to be used directly from command methods. Refer to [DSharpPlus' documentation][Dsp-Arguments] for more information. If the cog doesn't have any argument converter, leave the method empty.                               |
 
 ### Nuget Dependencies
 If your cog depends on a Nuget package that Akko does not use, you'll have to include the `.dll` for that package in the same folder as the `.dll` of your cog.
@@ -75,3 +122,5 @@ If your cog depends on a Nuget package that Akko does not use, you'll have to in
 [Dsp-Commands]: https://dsharpplus.github.io/articles/commands/intro.html#taking-user-input
 [Dsp-Arguments]: https://dsharpplus.github.io/articles/commands/argument_converters.html
 [Dsp-Components]: https://dsharpplus.github.io/articles/advanced_topics/buttons.html
+[Dependency-Injection]: https://docs.microsoft.com/en-us/dotnet/core/extensions/dependency-injection
+[DI-Guidelines]: https://docs.microsoft.com/en-us/dotnet/core/extensions/dependency-injection-guidelines
