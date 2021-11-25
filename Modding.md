@@ -84,7 +84,7 @@ If you want to register your service under a specific interface or parent class,
 public class MyService : IMyService { }
 ```
 
-Just make sure your service actually implements/inherits the type in the generic parameter, otherwise you're going to get an exception at startup.
+Just make sure your service actually implements/inherits the type in the generic parameter, otherwise you're going to get an error during startup.
 
 If you want to learn more, check out the guidelines [here][DI-Guidelines].
 
