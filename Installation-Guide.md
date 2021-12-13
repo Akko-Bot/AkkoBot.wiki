@@ -106,8 +106,11 @@ token: ODkzNTP4NtAxNTI5OTc2ODUy.YVc3ww.1XIVZ_4Azm1yOMCKHDPvJRxxbak
 ```yaml
 database:
   role: derpinson
-  password: akkobestgirl
+  password: akkobestgurl
+  custom_connection_string:
 ```
+
+- The custom connection string is optional and should only be used if your database is not stored locally on your system or if you're having issues connecting to your database. You can check this [site][PostgreSQL-CStrings] for reference strings.
 
 ### Final Result
 - If you have followed every step on this guide, your `credentials.yaml` file should look like this:
@@ -118,10 +121,11 @@ owner_ids:
 token: ODkzNTP4NtAxNTI5OTc2ODUy.YVc3ww.1XIVZ_4Azm1yOMCKHDPvJRxxbak
 database:
   role: derpinson
-  password: akkobestgirl
+  password: akkobestgurl
+  custom_connection_string:
 ```
 
-- __Save the file__ and proceed with bot startup by pressing Enter on the terminal. If everything is alright, your bot should be online on Discord and responding to commands!
+- __Save the file__ and proceed with the bot startup by pressing Enter on the terminal. If everything is alright, your bot should be online on Discord and responding to commands!
 
 [DeveloperPortal]: https://discord.com/developers/applications
 [DeveloperBot]: https://i.imgur.com/8iH8zfo.png
@@ -136,5 +140,6 @@ database:
 [HowToIdMention]: https://i.imgur.com/hbeSkXk.gif
 [DevModeOption]: https://i.imgur.com/BtCSdqe.png
 [CopyIdOption]: https://i.imgur.com/tpyPaOr.png
+[PostgreSQL-CStrings]: https://www.connectionstrings.com/npgsql/
 [PostgreSQL-Guide]: ../PostgreSQL-Installation
 [Source-Guide]: ../Installing-From-Source
