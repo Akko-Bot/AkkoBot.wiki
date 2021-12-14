@@ -30,10 +30,10 @@
 	- Execute the file directly if compilation was self-contained.
 - Once the bot is running, go through the [credentials setup][Creds-Setup] and you should be done.
 
-[Installation-Guide]: ../Installation-Guide
-[PostgreSQL-Guide]: ../PostgreSQL-Installation
-[Discord-Setup]: ../Installation-Guide#discord-setup
-[Creds-Setup]: ../Installation-Guide#setting-up-the-owner-id
+[Installation-Guide]: ../wiki/Installation-Guide
+[PostgreSQL-Guide]: ../wiki/PostgreSQL-Installation
+[Discord-Setup]: ../wiki/Installation-Guide#discord-setup
+[Creds-Setup]: ../wiki/Installation-Guide#setting-up-the-owner-id
 [Dotnet]: https://dotnet.microsoft.com/download/dotnet
 [Git]: https://git-scm.com/downloads
 [DotnetPublish]: https://docs.microsoft.com/en-us/dotnet/core/tools/dotnet-publish
