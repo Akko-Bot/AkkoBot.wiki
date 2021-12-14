@@ -135,11 +135,11 @@ database:
 [DeveloperScope]: https://i.imgur.com/YC1ipBl.png
 [DeveloperPermissions]: https://i.imgur.com/BnUbEx1.png
 [DeveloperInvite]: https://i.imgur.com/ZPYeEsm.png
-[Releases]: ../../releases
+[Releases]: ../AkkoBot/releases
 [DevPortal]: https://discord.com/developers/applications
 [HowToIdMention]: https://i.imgur.com/hbeSkXk.gif
 [DevModeOption]: https://i.imgur.com/BtCSdqe.png
 [CopyIdOption]: https://i.imgur.com/tpyPaOr.png
 [PostgreSQL-CStrings]: https://www.connectionstrings.com/npgsql/
-[PostgreSQL-Guide]: ../PostgreSQL-Installation
-[Source-Guide]: ../Installing-From-Source
+[PostgreSQL-Guide]: ../wiki/PostgreSQL-Installation
+[Source-Guide]: ../wiki/Installing-From-Source
