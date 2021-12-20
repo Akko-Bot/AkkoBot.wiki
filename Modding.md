@@ -67,7 +67,7 @@ Then the service can be injected on classes that need it.
 public class SomeClass
 {
     private readonly MyService _service;
-	
+
     public SomeClass(MyService service)
     {
         _service = service
@@ -106,6 +106,8 @@ Create a class and implement the `ICogSetup` interface. The class itself doesn't
 |:---------------------------|:-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
 | Name                       | Defines the name of the cog. It’s not important for registration.                                                                                                                                                                                                                                                                    |
 | Author                     | Defines the author of the cog. It's not important for registration.                                                                                                                                                                                                                                                                  |
+| Version                    | Defines the version of this cog. It's not important for registration.                                                                                                                                                                                                                                                                |
+| Description                | A brief description of what the cog does.  It's not important for registration.                                                                                                                                                                                                                                                      |
 | LocalizationDirectory      | Defines the local path of the directory Akko should look for localization files of the cog, if they exist. This registers the response strings in those files into the `ILocalizer` in the DI container. If the cog doesn't use localization files, leave it as `null` or `string.Empty`.                                            |
 | RegisterServices           | Use this method to add your own services to the DI container, specifically those that require a factory method or a concrete implementation of it. If the service doesn't require either of these, apply the `CommandServiceAttribute` attribute to it instead. If the cog doesn't have services of its own, leave the method empty. |
 | RegisterSlashCommands      | Use this method to add slash commands to Akko or subscribe your own methods related to interactivity to Discord's websocket events. If the cog doesn't have either, leave the method empty.                                                                                                                                          |
