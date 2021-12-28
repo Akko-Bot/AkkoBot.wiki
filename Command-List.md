@@ -4,7 +4,7 @@ Use `Ctrl + F` on your browser to look for a command.
 
 ## List of Commands
 
-- Command: alias add
+- Command: **alias add**
 - Description: Adds an alias for the specified command. If the alias has space in it, wrap it around quotation marks.
 - Requires: Manage Server
 - Arguments:
@@ -14,7 +14,7 @@ Use `Ctrl + F` on your browser to look for a command.
 
 ---
 
-- Command: alias remove
+- Command: **alias remove**
 - Aliases: rm
 - Description: Removes an alias.
 - Requires: Manage Server
@@ -24,19 +24,19 @@ Use `Ctrl + F` on your browser to look for a command.
 
 ---
 
-- Command: alias clear
+- Command: **alias clear**
 - Description: Removes all aliases from this server. If used in direct message with the bot, removes all global aliases.
 - Requires: Manage Server
 
 ---
 
-- Command: alias list
+- Command: **alias list**
 - Aliases: show
 - Description: Lists all aliases available in this server. Use it in direct message with the bot to list all global aliases.
 
 ---
 
-- Command: antialt
+- Command: **antialt**
 - Description: Enables the anti-alt filter on the server. User accounts are considered as an alt if they are created and join the server within the specified time frame. Available actions: __AddRole__, __Mute__, __Kick__, __Ban__. Provide no parameter to disable.
 - Requires: Manage Server
 - Arguments:
@@ -47,7 +47,7 @@ Use `Ctrl + F` on your browser to look for a command.
 
 ---
 
-- Command: autocommand addscheduled
+- Command: **autocommand addscheduled**
 - Description: Adds an autocommand that expires after it is triggered.
 - Requires: Bot Ownership
 - Arguments:
@@ -57,7 +57,7 @@ Use `Ctrl + F` on your browser to look for a command.
 
 ---
 
-- Command: autocommand addrepeated
+- Command: **autocommand addrepeated**
 - Description: Adds an autocommand that executes indefinitely at the specified interval.
 - Requires: Bot Ownership
 - Arguments:
@@ -67,7 +67,7 @@ Use `Ctrl + F` on your browser to look for a command.
 
 ---
 
-- Command: autocommand addstartup
+- Command: **autocommand addstartup**
 - Description: Adds an autocommand that executes as soon as the bot connects to Discord.
 - Requires: Bot Ownership
 - Arguments:
@@ -76,7 +76,7 @@ Use `Ctrl + F` on your browser to look for a command.
 
 ---
 
-- Command: autocommand remove
+- Command: **autocommand remove**
 - Aliases: rm
 - Description: Removes an autocommand with the specified ID.
 - Requires: Bot Ownership
@@ -86,14 +86,14 @@ Use `Ctrl + F` on your browser to look for a command.
 
 ---
 
-- Command: autocommand list
+- Command: **autocommand list**
 - Aliases: show
 - Description: Lists all autocommands you have created.
 - Requires: Bot Ownership
 
 ---
 
-- Command: autoslowmode set
+- Command: **autoslowmode set**
 - Description: Enables automatic slowmode for the server. When a user sends a certain amount of messages within the specified time frame, slow mode will be automatically enabled in the channel the messages were sent. Users with permission to ManageMessages or ManageChannels will not trigger the slow mode. Channels that already have slow mode enabled are unaffected. Provide no parameter to disable.
 - Requires: Manage Channels, Manage Messages
 - Arguments:
@@ -105,7 +105,7 @@ Use `Ctrl + F` on your browser to look for a command.
 
 ---
 
-- Command: autoslowmode ignore
+- Command: **autoslowmode ignore**
 - Description: Adds a user, channel and/or role IDs to the list of ignored IDs, disabling the activation of slow mode for them.
 - Requires: Manage Channels, Manage Messages
 - Arguments:
@@ -120,20 +120,20 @@ Use `Ctrl + F` on your browser to look for a command.
 
 ---
 
-- Command: autoslowmode ignoreclear
+- Command: **autoslowmode ignoreclear**
 - Description: Removes all ignored IDs for the automatic slow mode.
 - Requires: Manage Channels, Manage Messages
 
 ---
 
-- Command: autoslowmode list
+- Command: **autoslowmode list**
 - Aliases: show
 - Description: Lists the settings for the automatic slow mode on this server.
 - Requires: Manage Channels, Manage Messages
 
 ---
 
-- Command: ban
+- Command: **ban**
 - Aliases: b
 - Description: Bans a user.
 - Requires: Ban Members
@@ -145,7 +145,7 @@ Use `Ctrl + F` on your browser to look for a command.
 
 ---
 
-- Command: blacklist add
+- Command: **blacklist add**
 - Description: Adds an entry to the blacklist.
 - Requires: Bot Ownership
 - Arguments:
@@ -159,7 +159,7 @@ Use `Ctrl + F` on your browser to look for a command.
 
 ---
 
-- Command: blacklist remove
+- Command: **blacklist remove**
 - Aliases: rm
 - Description: Removes an entry from the blacklist.
 - Requires: Bot Ownership
@@ -171,7 +171,7 @@ Use `Ctrl + F` on your browser to look for a command.
 
 ---
 
-- Command: blacklist addmany
+- Command: **blacklist addmany**
 - Description: Adds multiple IDs to the blacklist.
 - Requires: Bot Ownership
 - Arguments:
@@ -180,7 +180,7 @@ Use `Ctrl + F` on your browser to look for a command.
 
 ---
 
-- Command: blacklist removemany
+- Command: **blacklist removemany**
 - Description: Removes multiple IDs from the blacklist.
 - Requires: Bot Ownership
 - Arguments:
@@ -189,7 +189,7 @@ Use `Ctrl + F` on your browser to look for a command.
 
 ---
 
-- Command: blacklist list
+- Command: **blacklist list**
 - Aliases: show
 - Description: Shows the blacklist. Provide no parameter to show all entry types.
 - Requires: Bot Ownership
@@ -199,13 +199,13 @@ Use `Ctrl + F` on your browser to look for a command.
 
 ---
 
-- Command: blacklist clear
+- Command: **blacklist clear**
 - Description: Clears the blacklist.
 - Requires: Bot Ownership
 
 ---
 
-- Command: blacklist check
+- Command: **blacklist check**
 - Description: Checks if the specified ID is blacklisted.
 - Requires: Bot Ownership
 - Arguments:
@@ -214,7 +214,7 @@ Use `Ctrl + F` on your browser to look for a command.
 
 ---
 
-- Command: botconfig prefix
+- Command: **botconfig prefix**
 - Description: Sets the default prefix for the bot.
 - Requires: Bot Ownership
 - Arguments:
@@ -223,14 +223,14 @@ Use `Ctrl + F` on your browser to look for a command.
 
 ---
 
-- Command: botconfig reloadlocales
+- Command: **botconfig reloadlocales**
 - Aliases: reloadresponses
 - Description: Reloads the response strings available to the bot.
 - Requires: Bot Ownership
 
 ---
 
-- Command: botconfig locale
+- Command: **botconfig locale**
 - Description: Sets the default language for the bot. Provide no parameter to see the list of available languages.
 - Requires: Bot Ownership
 - Arguments:
@@ -239,7 +239,7 @@ Use `Ctrl + F` on your browser to look for a command.
 
 ---
 
-- Command: botconfig okcolor
+- Command: **botconfig okcolor**
 - Description: Sets the default color that should be used on embeds.
 - Requires: Bot Ownership
 - Arguments:
@@ -248,7 +248,7 @@ Use `Ctrl + F` on your browser to look for a command.
 
 ---
 
-- Command: botconfig errorcolor
+- Command: **botconfig errorcolor**
 - Description: Sets the default color that should be used on embeds that return an error message.
 - Requires: Bot Ownership
 - Arguments:
@@ -257,7 +257,7 @@ Use `Ctrl + F` on your browser to look for a command.
 
 ---
 
-- Command: botconfig webhooklogname
+- Command: **botconfig webhooklogname**
 - Description: Sets the default name to be used on the webhooks for guild logs.
 - Requires: Bot Ownership
 - Arguments:
@@ -266,7 +266,7 @@ Use `Ctrl + F` on your browser to look for a command.
 
 ---
 
-- Command: botconfig embed
+- Command: **botconfig embed**
 - Aliases: useembed
 - Description: Sets whether the bot should use embeds for responses or not.
 - Requires: Bot Ownership
@@ -276,7 +276,7 @@ Use `Ctrl + F` on your browser to look for a command.
 
 ---
 
-- Command: botconfig dm
+- Command: **botconfig dm**
 - Aliases: dms, respondtodms
 - Description: Sets whether the bot should execute commands in direct messages or not. Requires a restart to take effect.
 - Requires: Bot Ownership
@@ -286,7 +286,17 @@ Use `Ctrl + F` on your browser to look for a command.
 
 ---
 
-- Command: botconfig help
+- Command: **botconfig markdm**
+- Aliases: markdms
+- Description: Defines whether greet messages and tags sent in direct message should have a note appended informing the user what server they originate from.
+- Requires: Bot Ownership
+- Arguments:
+	> markDmsWithSource: __true__ to enable, __false__ to disable.
+
+
+---
+
+- Command: **botconfig help**
 - Aliases: withhelp
 - Description: Sets whether the bot should respond to help commands or not.
 - Requires: Bot Ownership
@@ -296,7 +306,26 @@ Use `Ctrl + F` on your browser to look for a command.
 
 ---
 
-- Command: botconfig mentionprefix
+- Command: **botconfig defaulthelp**
+- Aliases: withdefaulthelp
+- Description: Sets whether the bot should respond to help commands with no parameters.
+- Requires: Bot Ownership
+- Arguments:
+	> enableDefaultHelp: __true__ to enable, __false__ to disable.
+
+
+---
+
+- Command: **botconfig setdefaulthelp**
+- Description: Sets the default help message. Provide no parameter to reset.
+- Requires: Bot Ownership
+- Arguments:
+	> defaultHelpMessage: (Optional) The default help message.
+
+
+---
+
+- Command: **botconfig mentionprefix**
 - Aliases: mention
 - Description: Sets whether the bot should respond to commands executed with a mention to itself as a prefix. Requires a restart to take effect.
 - Requires: Bot Ownership
@@ -306,7 +335,7 @@ Use `Ctrl + F` on your browser to look for a command.
 
 ---
 
-- Command: botconfig casesensitive
+- Command: **botconfig casesensitive**
 - Aliases: case
 - Description: Sets whether commands should be case sensitive or not. Requires a restart to take effect.
 - Requires: Bot Ownership
@@ -316,17 +345,7 @@ Use `Ctrl + F` on your browser to look for a command.
 
 ---
 
-- Command: botconfig cachesize
-- Aliases: cache
-- Description: Sets how many messages should be cached per channel. Requires a restart to take effect.
-- Requires: Bot Ownership
-- Arguments:
-	> cacheSize: An integer number higher or equal to zero.
-
-
----
-
-- Command: botconfig timeout
+- Command: **botconfig timeout**
 - Description: Sets how long interactive commands should wait for user input, in seconds. Minimum of 10 seconds.
 - Requires: Bot Ownership
 - Arguments:
@@ -335,7 +354,7 @@ Use `Ctrl + F` on your browser to look for a command.
 
 ---
 
-- Command: botconfig warnexpire
+- Command: **botconfig warnexpire**
 - Aliases: warne
 - Description: Sets for how long warnings should last before being automatically removed. Set it to __0d__ to disable automatic deletion.
 - Requires: Bot Ownership
@@ -345,7 +364,7 @@ Use `Ctrl + F` on your browser to look for a command.
 
 ---
 
-- Command: botconfig gatekeepbulktime
+- Command: **botconfig gatekeepbulktime**
 - Description: Sets how long the bot should wait before sending a bulk greeting or farewell message when multiple users join or leave the server simultaneously.
 - Requires: Bot Ownership
 - Arguments:
@@ -354,14 +373,24 @@ Use `Ctrl + F` on your browser to look for a command.
 
 ---
 
-- Command: botconfig list
+- Command: **botconfig cachesize**
+- Aliases: cache
+- Description: Sets how many messages should be cached per channel. Requires a restart to take effect.
+- Requires: Bot Ownership
+- Arguments:
+	> cacheSize: An integer number higher or equal to zero.
+
+
+---
+
+- Command: **botconfig list**
 - Aliases: show
 - Description: Shows the bot's current settings.
 - Requires: Bot Ownership
 
 ---
 
-- Command: botconfig log level
+- Command: **botconfig log level**
 - Description: Sets the minimum severity level of the logs that should be registered.
 - Requires: Bot Ownership
 - Arguments:
@@ -370,7 +399,7 @@ Use `Ctrl + F` on your browser to look for a command.
 
 ---
 
-- Command: botconfig log format
+- Command: **botconfig log format**
 - Description: Sets the log format used for logging.
 - Requires: Bot Ownership
 - Arguments:
@@ -379,7 +408,7 @@ Use `Ctrl + F` on your browser to look for a command.
 
 ---
 
-- Command: botconfig log timeformat
+- Command: **botconfig log timeformat**
 - Description: Sets the time format used for logging on the console. You can find the reference [here](https://docs.microsoft.com/en-us/dotnet/standard/base-types/custom-date-and-time-format-strings).
 - Requires: Bot Ownership
 - Arguments:
@@ -388,7 +417,7 @@ Use `Ctrl + F` on your browser to look for a command.
 
 ---
 
-- Command: botconfig log filetimestamp
+- Command: **botconfig log filetimestamp**
 - Description: Sets the time format used on the file name for log files. You can find the reference [here](https://docs.microsoft.com/en-us/dotnet/standard/base-types/custom-date-and-time-format-strings).
 - Requires: Bot Ownership
 - Arguments:
@@ -397,7 +426,7 @@ Use `Ctrl + F` on your browser to look for a command.
 
 ---
 
-- Command: botconfig log save
+- Command: **botconfig log save**
 - Description: Sets whether logs should be saved to a text file.
 - Requires: Bot Ownership
 - Arguments:
@@ -406,7 +435,7 @@ Use `Ctrl + F` on your browser to look for a command.
 
 ---
 
-- Command: botconfig log size
+- Command: **botconfig log size**
 - Aliases: setsize
 - Description: Defines the size a log file should have, in MB.
 - Requires: Bot Ownership
@@ -416,7 +445,7 @@ Use `Ctrl + F` on your browser to look for a command.
 
 ---
 
-- Command: botconfig owner add
+- Command: **botconfig owner add**
 - Description: Adds a bot owner to the credentials file.
 - Requires: Bot Ownership
 - Arguments:
@@ -425,7 +454,7 @@ Use `Ctrl + F` on your browser to look for a command.
 
 ---
 
-- Command: botconfig owner remove
+- Command: **botconfig owner remove**
 - Aliases: rm
 - Description: Removes a bot owner from the credentials file.
 - Requires: Bot Ownership
@@ -435,14 +464,14 @@ Use `Ctrl + F` on your browser to look for a command.
 
 ---
 
-- Command: botconfig owner list
+- Command: **botconfig owner list**
 - Aliases: show
 - Description: Lists the bot owners.
 - Requires: Bot Ownership
 
 ---
 
-- Command: channelid
+- Command: **channelid**
 - Aliases: cid
 - Description: Shows the ID of the specified channel. Provide no parameter to show the ID of the current channel.
 - Arguments:
@@ -451,7 +480,7 @@ Use `Ctrl + F` on your browser to look for a command.
 
 ---
 
-- Command: channelinfo
+- Command: **channelinfo**
 - Aliases: cinfo
 - Description: Shows basic information about the specified Discord channel. Provide no parameter to show information about the current channel.
 - Arguments:
@@ -460,7 +489,7 @@ Use `Ctrl + F` on your browser to look for a command.
 
 ---
 
-- Command: chatmute
+- Command: **chatmute**
 - Description: Server mutes a user, preventing them from messaging on text channels.
 - Requires: Mute Members
 - Arguments:
@@ -470,7 +499,7 @@ Use `Ctrl + F` on your browser to look for a command.
 
 ---
 
-- Command: chatunmute
+- Command: **chatunmute**
 - Description: Server unmutes a user, allowing them to message on text channels.
 - Requires: Mute Members
 - Arguments:
@@ -480,7 +509,7 @@ Use `Ctrl + F` on your browser to look for a command.
 
 ---
 
-- Command: checkperms
+- Command: **checkperms**
 - Description: Shows the permissions of a role or a user in the specified channel. Provide no parameter to check your own permissions in the current channel.
 - Arguments:
 	> role: ID or mention to a Discord role.
@@ -491,18 +520,31 @@ Use `Ctrl + F` on your browser to look for a command.
 
 ---
 
-- Command: commandoverride permission
+- Command: **cogs info**
+- Description: Shows information about the specified cog.
+- Arguments:
+	> name: The name of the cog.
+
+
+---
+
+- Command: **cogs list**
+- Description: Lists all cogs currently loaded.
+
+---
+
+- Command: **commandoverride permission**
 - Aliases: perm
 - Description: Sets the permissions required for the specified command.
 - Requires: Administrator
 - Arguments:
 	> command: A valid command.
-	> permissions: Discord [permissions](https://github.com/Kaoticz/AkkoBot/wiki/Permissions), wrapped around quotation marks and separated by space.
+	> permissions: Discord [permissions](https://github.com/Akko-Bot/AkkoBot/wiki/Permissions), wrapped around quotation marks and separated by space.
 
 
 ---
 
-- Command: commandoverride clear
+- Command: **commandoverride clear**
 - Description: Removes all permission overrides from the specified command.
 - Requires: Administrator
 - Arguments:
@@ -511,13 +553,13 @@ Use `Ctrl + F` on your browser to look for a command.
 
 ---
 
-- Command: commandoverride clearall
+- Command: **commandoverride clearall**
 - Description: Removes all permission overrides from this server. Using it in direct message removes all global overrides.
 - Requires: Administrator
 
 ---
 
-- Command: commandoverride user
+- Command: **commandoverride user**
 - Description: Toggles command usage for the specified user.
 - Requires: Administrator
 - Arguments:
@@ -527,7 +569,7 @@ Use `Ctrl + F` on your browser to look for a command.
 
 ---
 
-- Command: commandoverride role
+- Command: **commandoverride role**
 - Description: Toggles command usage for the specified role.
 - Requires: Administrator
 - Arguments:
@@ -537,7 +579,7 @@ Use `Ctrl + F` on your browser to look for a command.
 
 ---
 
-- Command: commandoverride channel
+- Command: **commandoverride channel**
 - Description: Toggles command usage for the specified channel.
 - Requires: Administrator
 - Arguments:
@@ -547,13 +589,13 @@ Use `Ctrl + F` on your browser to look for a command.
 
 ---
 
-- Command: commandoverride list
+- Command: **commandoverride list**
 - Description: Lists the permission overrides in this server or the global overrides if used in direct message with the bot.
 - Requires: Administrator
 
 ---
 
-- Command: cooldown add
+- Command: **cooldown add**
 - Description: Sets the cooldown for a command. Use it in direct message with the bot to make the cooldown global.
 - Requires: Manage Server
 - Arguments:
@@ -563,7 +605,7 @@ Use `Ctrl + F` on your browser to look for a command.
 
 ---
 
-- Command: cooldown remove
+- Command: **cooldown remove**
 - Aliases: rm
 - Description: Removes the cooldown from a command. Use it in direct message with the bot to remove a global cooldown.
 - Requires: Manage Server
@@ -573,13 +615,13 @@ Use `Ctrl + F` on your browser to look for a command.
 
 ---
 
-- Command: cooldown list
+- Command: **cooldown list**
 - Aliases: show
 - Description: Lists all active cooldowns on this server. Use it in direct message with the bot to list global cooldowns.
 
 ---
 
-- Command: createcategorychannel
+- Command: **createcategorychannel**
 - Aliases: ccch
 - Description: Creates a category.
 - Requires: Manage Channels, Manage Threads
@@ -589,7 +631,7 @@ Use `Ctrl + F` on your browser to look for a command.
 
 ---
 
-- Command: createprivatethread
+- Command: **createprivatethread**
 - Aliases: cpvth
 - Description: Creates a private thread on the current channel with the specified name. Only works for servers with boost level 2 or higher.
 - Requires: Create Private Threads, Create Private Threads, Manage Channels, Manage Threads
@@ -599,10 +641,10 @@ Use `Ctrl + F` on your browser to look for a command.
 
 ---
 
-- Command: createpublicthread
+- Command: **createpublicthread**
 - Aliases: cpth
 - Description: Creates a public thread on the current channel with the specified name.
-- Requires: perm_use_public_threads, perm_use_public_threads, Manage Channels, Manage Threads
+- Requires: Create Public Threads, Create Public Threads, Manage Channels, Manage Threads
 - Arguments:
 	> name: Name of the channel.
 	> message: (Optional) ID or URL to a Discord message.
@@ -610,7 +652,7 @@ Use `Ctrl + F` on your browser to look for a command.
 
 ---
 
-- Command: createrole
+- Command: **createrole**
 - Aliases: cr
 - Description: Creates a Discord role.
 - Requires: Manage Roles
@@ -620,7 +662,7 @@ Use `Ctrl + F` on your browser to look for a command.
 
 ---
 
-- Command: createtextchannel
+- Command: **createtextchannel**
 - Aliases: ctch
 - Description: Creates a text channel.
 - Requires: Manage Channels, Manage Threads
@@ -630,7 +672,7 @@ Use `Ctrl + F` on your browser to look for a command.
 
 ---
 
-- Command: createvoicechannel
+- Command: **createvoicechannel**
 - Aliases: cvch
 - Description: Creates a voice channel.
 - Requires: Manage Channels, Manage Threads
@@ -640,7 +682,7 @@ Use `Ctrl + F` on your browser to look for a command.
 
 ---
 
-- Command: deafen
+- Command: **deafen**
 - Aliases: deaf
 - Description: Applies server deafening to a user.
 - Requires: Deafen Members
@@ -651,14 +693,14 @@ Use `Ctrl + F` on your browser to look for a command.
 
 ---
 
-- Command: deleteallroles
+- Command: **deleteallroles**
 - Aliases: dar
 - Description: Deletes all roles on this server that are below the bot and the user who used the command.
 - Requires: Manage Roles
 
 ---
 
-- Command: deletechannel
+- Command: **deletechannel**
 - Aliases: dtch, dvch, dch
 - Description: Deletes a Discord channel.
 - Requires: Manage Channels, Manage Threads
@@ -668,7 +710,7 @@ Use `Ctrl + F` on your browser to look for a command.
 
 ---
 
-- Command: deleterole
+- Command: **deleterole**
 - Aliases: dr
 - Description: Deletes a Discord role.
 - Requires: Manage Roles
@@ -678,7 +720,7 @@ Use `Ctrl + F` on your browser to look for a command.
 
 ---
 
-- Command: edit
+- Command: **edit**
 - Description: Edits the specified bot message.
 - Requires: Manage Messages
 - Arguments:
@@ -688,12 +730,12 @@ Use `Ctrl + F` on your browser to look for a command.
 
 ---
 
-- Command: emoji list
+- Command: **emoji list**
 - Description: Lists all emojis in this server.
 
 ---
 
-- Command: emoji show
+- Command: **emoji show**
 - Aliases: showemoji, se
 - Description: Shows the name and URL of the specified emojis.
 - Arguments:
@@ -702,7 +744,7 @@ Use `Ctrl + F` on your browser to look for a command.
 
 ---
 
-- Command: emoji add
+- Command: **emoji add**
 - Description: Adds server emojis. Emojis must be in `.png` or `.gif` format and be under 256Kb in size. Provide no parameter to add emojis from the attachment.
 - Requires: Manage Emojis
 - Arguments:
@@ -717,7 +759,7 @@ Use `Ctrl + F` on your browser to look for a command.
 
 ---
 
-- Command: emoji remove
+- Command: **emoji remove**
 - Aliases: rm
 - Description: Removes server emojis.
 - Requires: Manage Emojis
@@ -727,7 +769,7 @@ Use `Ctrl + F` on your browser to look for a command.
 
 ---
 
-- Command: emoji rename
+- Command: **emoji rename**
 - Aliases: ren
 - Description: Renames a server emoji.
 - Requires: Manage Emojis
@@ -738,7 +780,7 @@ Use `Ctrl + F` on your browser to look for a command.
 
 ---
 
-- Command: emoji setrole
+- Command: **emoji setrole**
 - Aliases: setroles
 - Description: Defines the roles that can use the specified emoji. This only works if the bot is listed as an integration in your server.
 - Requires: Manage Emojis, Manage Roles
@@ -749,7 +791,7 @@ Use `Ctrl + F` on your browser to look for a command.
 
 ---
 
-- Command: emoji removerole
+- Command: **emoji removerole**
 - Aliases: removeroles
 - Description: Makes the specified emoji available to all users in the server. This only works if the bot is listed as an integration in your server.
 - Requires: Manage Emojis, Manage Roles
@@ -759,7 +801,7 @@ Use `Ctrl + F` on your browser to look for a command.
 
 ---
 
-- Command: exportcommands
+- Command: **exportcommands**
 - Aliases: exportcmds
 - Description: Exports all visible commands to a text file. Formats available are __yaml__ and __json__.
 - Requires: Bot Ownership
@@ -769,7 +811,7 @@ Use `Ctrl + F` on your browser to look for a command.
 
 ---
 
-- Command: farewellchannel
+- Command: **farewellchannel**
 - Description: Sets the channel where the farewell message should be sent to. Provide no parameter to remove.
 - Requires: Manage Server
 - Arguments:
@@ -778,7 +820,7 @@ Use `Ctrl + F` on your browser to look for a command.
 
 ---
 
-- Command: farewelldelete
+- Command: **farewelldelete**
 - Aliases: farewelldel, byedel
 - Description: Sets the time for the automatic deletion of farewell messages. Provide no parameter to disable.
 - Requires: Manage Server
@@ -788,7 +830,7 @@ Use `Ctrl + F` on your browser to look for a command.
 
 ---
 
-- Command: farewellmessage
+- Command: **farewellmessage**
 - Aliases: farewellmsg, farewell, byemsg, bye
 - Description: Sets the message to be sent when users leave the server. Provide no parameter to visualize the current farewell message.
 - Requires: Manage Server
@@ -798,7 +840,7 @@ Use `Ctrl + F` on your browser to look for a command.
 
 ---
 
-- Command: filtercontent url
+- Command: **filtercontent url**
 - Aliases: link
 - Description: Toggles deletion of any message that doesn't contain a URL in the specified channel. Provide no parameter to toggle deletion in the current channel.
 - Requires: Manage Server
@@ -808,7 +850,7 @@ Use `Ctrl + F` on your browser to look for a command.
 
 ---
 
-- Command: filtercontent attachment
+- Command: **filtercontent attachment**
 - Aliases: att
 - Description: Toggles deletion of any message that doesn't contain an attachment in the specified channel. Provide no parameter to toggle deletion in the current channel.
 - Requires: Manage Server
@@ -818,7 +860,7 @@ Use `Ctrl + F` on your browser to look for a command.
 
 ---
 
-- Command: filtercontent image
+- Command: **filtercontent image**
 - Aliases: img
 - Description: Toggles deletion of any message that doesn't contain an image in the specified channel. Provide no parameter to toggle deletion in the current channel.
 - Requires: Manage Server
@@ -828,7 +870,7 @@ Use `Ctrl + F` on your browser to look for a command.
 
 ---
 
-- Command: filtercontent invite
+- Command: **filtercontent invite**
 - Description: Toggles deletion of any message that doesn't contain a server invite in the specified channel. Provide no parameter to toggle deletion in the current channel.
 - Requires: Manage Server
 - Arguments:
@@ -837,7 +879,7 @@ Use `Ctrl + F` on your browser to look for a command.
 
 ---
 
-- Command: filtercontent sticker
+- Command: **filtercontent sticker**
 - Description: Toggles deletion of any message that doesn't contain a sticker in the specified channel. Provide no parameter to toggle deletion in the current channel.
 - Requires: Manage Server
 - Arguments:
@@ -846,7 +888,7 @@ Use `Ctrl + F` on your browser to look for a command.
 
 ---
 
-- Command: filtercontent command
+- Command: **filtercontent command**
 - Aliases: cmd
 - Description: Toggles deletion of any message that doesn't contain a valid command in the specified channel. Provide no parameter to toggle deletion in the current channel.
 - Requires: Manage Server
@@ -856,7 +898,7 @@ Use `Ctrl + F` on your browser to look for a command.
 
 ---
 
-- Command: filtercontent remove
+- Command: **filtercontent remove**
 - Aliases: rm
 - Description: Removes a content filter.
 - Requires: Manage Server
@@ -868,34 +910,34 @@ Use `Ctrl + F` on your browser to look for a command.
 
 ---
 
-- Command: filtercontent clear
+- Command: **filtercontent clear**
 - Description: Removes all content filters from this server.
 - Requires: Manage Server
 
 ---
 
-- Command: filtercontent list
+- Command: **filtercontent list**
 - Aliases: show
 - Description: Lists all content filters currently active in this server.
 - Requires: Manage Server
 
 ---
 
-- Command: filterinvite
+- Command: **filterinvite**
 - Aliases: fi
 - Description: Toggles the automatic deletion of messages containing invites on the server.
 - Requires: Manage Server
 
 ---
 
-- Command: filtersticker
+- Command: **filtersticker**
 - Aliases: fs
 - Description: Toggles the automatic deletion of messages containing stickers on the server.
 - Requires: Manage Server
 
 ---
 
-- Command: filterword add
+- Command: **filterword add**
 - Description: Adds a word to the word filter. Messages that contain any filtered word will be automatically deleted. Matches are case-insensitive. Use asterisk `*` at the end of the word to match any word that begins with the specified word, at the beginning to match any word that ends with the specified word or both to match any word that contains the specified word. Use no asterisk for exact matches.
 - Requires: Manage Server
 - Arguments:
@@ -904,7 +946,7 @@ Use `Ctrl + F` on your browser to look for a command.
 
 ---
 
-- Command: filterword addmany
+- Command: **filterword addmany**
 - Description: Adds multiple words to the list of filtered words. Separate them with space. Messages that contain any filtered word will be automatically deleted. Matches are case-insensitive. Use asterisk `*` at the end of the word to match any word that begins with the specified word, at the end to match any word that ends with the specified word or both to match any word that contains the specified word. Use no asterisk for exact matches.
 - Requires: Manage Server
 - Arguments:
@@ -913,7 +955,7 @@ Use `Ctrl + F` on your browser to look for a command.
 
 ---
 
-- Command: filterword message
+- Command: **filterword message**
 - Description: Sets the notification message to be automatically sent when a filtered message gets deleted.
 - Requires: Manage Server
 - Arguments:
@@ -922,19 +964,19 @@ Use `Ctrl + F` on your browser to look for a command.
 
 ---
 
-- Command: filterword notify
+- Command: **filterword notify**
 - Description: Toggles whether the notification message should be sent when a filtered message gets deleted.
 - Requires: Manage Server
 
 ---
 
-- Command: filterword warn
+- Command: **filterword warn**
 - Description: Toggles whether filtered messages should automatically issue a warning to the offending user.
 - Requires: Manage Server
 
 ---
 
-- Command: filterword addignore
+- Command: **filterword addignore**
 - Description: Adds a user, channel and/or role IDs to the list of ignored IDs, disabling the word filter for them.
 - Requires: Manage Server
 - Arguments:
@@ -943,7 +985,7 @@ Use `Ctrl + F` on your browser to look for a command.
 
 ---
 
-- Command: filterword removeignore
+- Command: **filterword removeignore**
 - Aliases: rmignore
 - Description: Removes a user, channel and/or role IDs from the list of ignored IDs.
 - Requires: Manage Server
@@ -953,7 +995,7 @@ Use `Ctrl + F` on your browser to look for a command.
 
 ---
 
-- Command: filterword remove
+- Command: **filterword remove**
 - Aliases: rm
 - Description: Removes a word from the list of filtered words.
 - Requires: Manage Server
@@ -963,7 +1005,7 @@ Use `Ctrl + F` on your browser to look for a command.
 
 ---
 
-- Command: filterword removemany
+- Command: **filterword removemany**
 - Aliases: rmmany
 - Description: Removes multiple words from the list of filtered words. Separate them with space.
 - Requires: Manage Server
@@ -973,25 +1015,25 @@ Use `Ctrl + F` on your browser to look for a command.
 
 ---
 
-- Command: filterword clear
+- Command: **filterword clear**
 - Description: Removes all words from the list of filtered words.
 - Requires: Manage Server
 
 ---
 
-- Command: filterword enable
+- Command: **filterword enable**
 - Description: Toggles the automatic deletion of messages containing filtered words on the server. Also affects the automatic deletion of stickers and server invites.
 - Requires: Manage Server
 
 ---
 
-- Command: filterword list
+- Command: **filterword list**
 - Aliases: show
 - Description: Lists all filtered words in the server and the users, channels, and roles ignored by the word filter.
 
 ---
 
-- Command: globalcommand
+- Command: **globalcommand**
 - Aliases: gcmd
 - Description: Toggles activation of a command.
 - Requires: Bot Ownership
@@ -1001,7 +1043,7 @@ Use `Ctrl + F` on your browser to look for a command.
 
 ---
 
-- Command: globalmodule
+- Command: **globalmodule**
 - Aliases: gmod
 - Description: Toggles activation of all commands in the specified module.
 - Requires: Bot Ownership
@@ -1011,7 +1053,7 @@ Use `Ctrl + F` on your browser to look for a command.
 
 ---
 
-- Command: greetchannel
+- Command: **greetchannel**
 - Description: Sets the channel where the greet message should be sent to. Provide no parameter to remove.
 - Requires: Manage Server
 - Arguments:
@@ -1020,7 +1062,7 @@ Use `Ctrl + F` on your browser to look for a command.
 
 ---
 
-- Command: greetdelete
+- Command: **greetdelete**
 - Aliases: greetdel
 - Description: Sets the time for the automatic deletion of greet messages. Provide no parameter to disable.
 - Requires: Manage Server
@@ -1030,13 +1072,13 @@ Use `Ctrl + F` on your browser to look for a command.
 
 ---
 
-- Command: greetdm
+- Command: **greetdm**
 - Description: Toggles whether greet messages should be sent in the server or to the user's direct message. Note that users who disallow direct messages from non-friends won't get the greeting message.
 - Requires: Manage Server
 
 ---
 
-- Command: greetmessage
+- Command: **greetmessage**
 - Aliases: greetmsg, greet
 - Description: Sets the message to be sent when users join the server. Provide no parameter to visualize the current greet message.
 - Requires: Manage Server
@@ -1046,7 +1088,7 @@ Use `Ctrl + F` on your browser to look for a command.
 
 ---
 
-- Command: help
+- Command: **help**
 - Aliases: h
 - Description: Shows help for the specified command or the default help message if no command is specified.
 - Arguments:
@@ -1055,7 +1097,7 @@ Use `Ctrl + F` on your browser to look for a command.
 
 ---
 
-- Command: infractions
+- Command: **infractions**
 - Aliases: warnlog
 - Description: Shows the list of infractions of a user.
 - Arguments:
@@ -1064,7 +1106,7 @@ Use `Ctrl + F` on your browser to look for a command.
 
 ---
 
-- Command: inrole
+- Command: **inrole**
 - Description: Lists all users on this server with the specified role.
 - Arguments:
 	> role: ID or mention to a Discord role.
@@ -1072,7 +1114,7 @@ Use `Ctrl + F` on your browser to look for a command.
 
 ---
 
-- Command: invite add
+- Command: **invite add**
 - Aliases: create
 - Description: Creates a server invite. Provide no parameter to create an invite for the default channel that never expires.
 - Requires: Create Invite
@@ -1085,7 +1127,7 @@ Use `Ctrl + F` on your browser to look for a command.
 
 ---
 
-- Command: invite remove
+- Command: **invite remove**
 - Aliases: rm
 - Description: Deletes the specified invite.
 - Requires: Create Invite
@@ -1095,13 +1137,13 @@ Use `Ctrl + F` on your browser to look for a command.
 
 ---
 
-- Command: invite list
+- Command: **invite list**
 - Aliases: show
 - Description: Lists all active invites of this server.
 
 ---
 
-- Command: invite check
+- Command: **invite check**
 - Description: Shows basic information about the specified invite.
 - Arguments:
 	> invite: The link or code of a Discord server invite.
@@ -1109,7 +1151,7 @@ Use `Ctrl + F` on your browser to look for a command.
 
 ---
 
-- Command: kick
+- Command: **kick**
 - Aliases: k
 - Description: Kicks a user from the server.
 - Requires: Kick Members
@@ -1120,14 +1162,20 @@ Use `Ctrl + F` on your browser to look for a command.
 
 ---
 
-- Command: listdisabledcommands
+- Command: **leave**
+- Description: Makes the bot leave the specified server. Provide no parameter to make it leave the current server.
+- Requires: Bot Ownership
+
+---
+
+- Command: **listdisabledcommands**
 - Aliases: listdisabledcmds, ldc
 - Description: Lists all commands that have been disabled globally.
 - Requires: Bot Ownership
 
 ---
 
-- Command: listroles
+- Command: **listroles**
 - Aliases: roles
 - Description: Lists the roles of this server. Provide a user to see the user's roles.
 - Arguments:
@@ -1136,7 +1184,7 @@ Use `Ctrl + F` on your browser to look for a command.
 
 ---
 
-- Command: listservers
+- Command: **listservers**
 - Description: Lists the servers serviced by the specified shard. Provide no parameter to list the servers on the current shard.
 - Requires: Bot Ownership
 - Arguments:
@@ -1145,14 +1193,14 @@ Use `Ctrl + F` on your browser to look for a command.
 
 ---
 
-- Command: lockchannel
+- Command: **lockchannel**
 - Aliases: lockdown, lock
 - Description: Locks the current channel so users can't send messages to it. Users with permission to Kick Members, Ban Members or Manage Channels are immune.
 - Requires: Manage Channels
 
 ---
 
-- Command: log start
+- Command: **log start**
 - Description: Starts logging on the specified channel. Use `log list` to see the list of events available for logging. Provide no channel to output the logs in the current channel.
 - Requires: Manage Webhooks, Manage Server
 - Arguments:
@@ -1164,7 +1212,7 @@ Use `Ctrl + F` on your browser to look for a command.
 
 ---
 
-- Command: log stop
+- Command: **log stop**
 - Description: Stops logging of the specified log event.
 - Requires: Manage Webhooks, Manage Server
 - Arguments:
@@ -1173,7 +1221,7 @@ Use `Ctrl + F` on your browser to look for a command.
 
 ---
 
-- Command: log edit
+- Command: **log edit**
 - Description: Edits the webhook that sends logs to the specified channel.
 - Requires: Manage Webhooks, Manage Server
 - Arguments:
@@ -1184,14 +1232,29 @@ Use `Ctrl + F` on your browser to look for a command.
 
 ---
 
-- Command: log list
+- Command: **log ignore**
+- Description: Adds or removes the specified channel to the list of ignored channels.
+- Requires: Manage Webhooks, Manage Server
+- Arguments:
+	> channel: ID or mention to a Discord channel.
+
+
+---
+
+- Command: **log ignoreclear**
+- Description: Removes all entries from the list of ignored channels.
+- Requires: Manage Webhooks, Manage Server
+
+---
+
+- Command: **log list**
 - Aliases: show
 - Description: Lists the available log events and the channel they are currently active on.
 - Requires: Manage Webhooks, Manage Server
 
 ---
 
-- Command: modlog
+- Command: **modlog**
 - Description: Shows notices and infractions of a user.
 - Requires: Kick Members
 - Arguments:
@@ -1200,7 +1263,63 @@ Use `Ctrl + F` on your browser to look for a command.
 
 ---
 
-- Command: module
+- Command: **modrole add**
+- Description: Adds target roles to a modrole.
+- Requires: Manage Roles, Manage Server
+- Arguments:
+	> modrole: ID or mention to a Discord role.
+	> targetRoles: ID or mention to one or multiple Discord roles.
+
+
+---
+
+- Command: **modrole remove**
+- Aliases: rm
+- Description: Removes target roles from a modrole. Provide no target roles to remove the modrole.
+- Requires: Manage Roles, Manage Server
+- Arguments:
+	> modrole: ID or mention to a Discord role.
+
+	> modrole: ID or mention to a Discord role.
+	> targetRoles: ID or mention to one or multiple Discord roles.
+
+
+---
+
+- Command: **modrole behavior**
+- Description: Toggles the behavior of the specified modrole. Possible values are `EnforceHierarchy` (disallows users to assign or remove target roles that are above them in the role hierarchy) and `Exclusive` (only one target role can be assigned at a time).
+- Requires: Manage Roles, Manage Server
+- Arguments:
+	> modrole: ID or mention to a Discord role.
+	> behavior: The behavior of the modrole.
+
+
+---
+
+- Command: **modrole set**
+- Description: Adds a target role to the specified user.
+- Arguments:
+	> user: ID or mention to a Discord user.
+	> role: ID or mention to a Discord role.
+
+
+---
+
+- Command: **modrole unset**
+- Description: Removes a target role from the specified user.
+- Arguments:
+	> user: ID or mention to a Discord user.
+	> role: ID or mention to a Discord role.
+
+
+---
+
+- Command: **modrole list**
+- Description: Lists the modroles in the server.
+
+---
+
+- Command: **module**
 - Aliases: modules, cmds
 - Description: Lists the currently available modules. Specify a module name to see the commands available under that module.
 - Arguments:
@@ -1209,7 +1328,7 @@ Use `Ctrl + F` on your browser to look for a command.
 
 ---
 
-- Command: moveuser
+- Command: **moveuser**
 - Description: Moves a user to another voice channel. Provide no channel to force them to disconnect.
 - Requires: Manage Channels, Manage Threads
 - Arguments:
@@ -1219,7 +1338,7 @@ Use `Ctrl + F` on your browser to look for a command.
 
 ---
 
-- Command: mute
+- Command: **mute**
 - Description: Mutes a user from text and voice channels.
 - Requires: Mute Members
 - Arguments:
@@ -1233,7 +1352,7 @@ Use `Ctrl + F` on your browser to look for a command.
 
 ---
 
-- Command: notice
+- Command: **notice**
 - Aliases: note
 - Description: Adds a notice about a user.
 - Requires: Kick Members
@@ -1247,19 +1366,19 @@ Use `Ctrl + F` on your browser to look for a command.
 
 ---
 
-- Command: nsfwtoggle
+- Command: **nsfwtoggle**
 - Aliases: nsfw
 - Description: Toggles the NSFW property of the current text channel.
 - Requires: Manage Channels, Manage Threads
 
 ---
 
-- Command: ping
+- Command: **ping**
 - Description: Shows the websocket latency of this bot.
 
 ---
 
-- Command: playingstatus set
+- Command: **playingstatus set**
 - Description: Sets a static status for the bot. Available types are __Playing__, __Watching__, __Listening__ and __Competing__. Provide a URL to set up a __Streaming__ status. Provide no parameter to remove it.
 - Requires: Bot Ownership
 - Arguments:
@@ -1272,7 +1391,7 @@ Use `Ctrl + F` on your browser to look for a command.
 
 ---
 
-- Command: playingstatus add
+- Command: **playingstatus add**
 - Description: Adds a status to the list of rotating statuses. Available types are __Playing__, __Watching__, __Listening__ and __Competing__. Provide a URL to set up a __Streaming__ status.
 - Requires: Bot Ownership
 - Arguments:
@@ -1287,14 +1406,14 @@ Use `Ctrl + F` on your browser to look for a command.
 
 ---
 
-- Command: playingstatus list
-- Aliases: show
-- Description: Lists all rotating statuses and their corresponding ID.
+- Command: **playingstatus rotatestatus**
+- Aliases: rotate, ropl
+- Description: Toggles the rotation of the statuses in the rotation list.
 - Requires: Bot Ownership
 
 ---
 
-- Command: playingstatus remove
+- Command: **playingstatus remove**
 - Aliases: rm
 - Description: Removes the status with the specified ID.
 - Requires: Bot Ownership
@@ -1304,20 +1423,20 @@ Use `Ctrl + F` on your browser to look for a command.
 
 ---
 
-- Command: playingstatus clear
+- Command: **playingstatus clear**
 - Description: Removes all statuses from the bot.
 - Requires: Bot Ownership
 
 ---
 
-- Command: playingstatus rotatestatus
-- Aliases: ropl
-- Description: Toggles the rotation of the statuses in the rotation list.
+- Command: **playingstatus list**
+- Aliases: show
+- Description: Lists all rotating statuses and their corresponding ID.
 - Requires: Bot Ownership
 
 ---
 
-- Command: poll startsimple
+- Command: **poll startsimple**
 - Aliases: simple
 - Description: Starts a poll for a yes or no question.
 - Requires: Manage Messages
@@ -1327,7 +1446,7 @@ Use `Ctrl + F` on your browser to look for a command.
 
 ---
 
-- Command: poll startnumeric
+- Command: **poll startnumeric**
 - Aliases: numeric
 - Description: Starts a poll with up to 10 answers.
 - Requires: Manage Messages
@@ -1337,7 +1456,7 @@ Use `Ctrl + F` on your browser to look for a command.
 
 ---
 
-- Command: poll startanonymous
+- Command: **poll startanonymous**
 - Aliases: anonymous
 - Description: Starts a poll where users vote by typing the number of the answer in the current channel. It's also possible to vote by using the `poll vote` command in direct message with the bot.
 - Requires: Manage Messages
@@ -1347,7 +1466,7 @@ Use `Ctrl + F` on your browser to look for a command.
 
 ---
 
-- Command: poll status
+- Command: **poll status**
 - Aliases: check, result
 - Description: Checks the current state of the specified poll.
 - Arguments:
@@ -1356,7 +1475,7 @@ Use `Ctrl + F` on your browser to look for a command.
 
 ---
 
-- Command: poll stop
+- Command: **poll stop**
 - Aliases: end
 - Description: Stops the specified poll and shows its result. Provide no parameter to stop the latest poll on the current channel.
 - Requires: Manage Messages
@@ -1366,7 +1485,7 @@ Use `Ctrl + F` on your browser to look for a command.
 
 ---
 
-- Command: poll forcestop
+- Command: **poll forcestop**
 - Aliases: forceend
 - Description: Forces a poll to stop. Use this if you have accidentally deleted a poll and can't close it anymore.
 - Requires: Manage Server, Manage Messages
@@ -1376,7 +1495,7 @@ Use `Ctrl + F` on your browser to look for a command.
 
 ---
 
-- Command: poll vote
+- Command: **poll vote**
 - Description: Casts a vote to the specified anonymous poll.
 - Requires: Direct Message
 - Arguments:
@@ -1386,14 +1505,14 @@ Use `Ctrl + F` on your browser to look for a command.
 
 ---
 
-- Command: poll list
+- Command: **poll list**
 - Aliases: show
 - Description: Lists all active polls in this server.
 - Requires: Manage Messages
 
 ---
 
-- Command: prefix
+- Command: **prefix**
 - Description: Sets the prefix for all bot commands on this server. Provide no parameter to see the current server prefix.
 - Arguments:
 	> newPrefix: (Optional) The new prefix.
@@ -1401,7 +1520,7 @@ Use `Ctrl + F` on your browser to look for a command.
 
 ---
 
-- Command: prune
+- Command: **prune**
 - Aliases: clear
 - Description: Deletes the last `x` messages from this channel. Specify a user to only delete their lastest messages from this channel. Defaults to 50.
 - Requires: Manage Messages
@@ -1413,7 +1532,7 @@ Use `Ctrl + F` on your browser to look for a command.
 
 ---
 
-- Command: react
+- Command: **react**
 - Description: Reacts to a message with the specified emoji.
 - Requires: Manage Messages
 - Arguments:
@@ -1423,7 +1542,7 @@ Use `Ctrl + F` on your browser to look for a command.
 
 ---
 
-- Command: reactclear
+- Command: **reactclear**
 - Description: Removes all reactions from the specified message.
 - Requires: Manage Messages
 - Arguments:
@@ -1432,7 +1551,7 @@ Use `Ctrl + F` on your browser to look for a command.
 
 ---
 
-- Command: reactremove
+- Command: **reactremove**
 - Aliases: reactrm
 - Description: Removes a reaction from the specified message.
 - Requires: Manage Messages
@@ -1443,7 +1562,7 @@ Use `Ctrl + F` on your browser to look for a command.
 
 ---
 
-- Command: recreatechannel
+- Command: **recreatechannel**
 - Aliases: rcc
 - Description: Recreates a Discord channel.
 - Requires: Manage Channels, Manage Threads
@@ -1453,7 +1572,7 @@ Use `Ctrl + F` on your browser to look for a command.
 
 ---
 
-- Command: recreaterole
+- Command: **recreaterole**
 - Aliases: rcr
 - Description: Recreates a Discord role.
 - Requires: Manage Roles
@@ -1463,7 +1582,7 @@ Use `Ctrl + F` on your browser to look for a command.
 
 ---
 
-- Command: remind me
+- Command: **remind me**
 - Description: Sends a reminder in private message after the specified time.
 - Arguments:
 	> timeOfDay: Time of day, in `HH:mm` format (24 hours).
@@ -1479,7 +1598,7 @@ Use `Ctrl + F` on your browser to look for a command.
 
 ---
 
-- Command: remind here
+- Command: **remind here**
 - Description: Sends a reminder in the current channel after the specified time.
 - Arguments:
 	> timeOfDay: Time of day, in `HH:mm` format (24 hours).
@@ -1495,7 +1614,7 @@ Use `Ctrl + F` on your browser to look for a command.
 
 ---
 
-- Command: remind channel
+- Command: **remind channel**
 - Description: Sends a reminder to a text channel after the specified time.
 - Requires: Manage Messages
 - Arguments:
@@ -1515,7 +1634,7 @@ Use `Ctrl + F` on your browser to look for a command.
 
 ---
 
-- Command: remind remove
+- Command: **remind remove**
 - Aliases: rm
 - Description: Removes the reminder with the specified ID.
 - Arguments:
@@ -1524,13 +1643,13 @@ Use `Ctrl + F` on your browser to look for a command.
 
 ---
 
-- Command: remind list
+- Command: **remind list**
 - Aliases: show
 - Description: Lists all reminders you have created.
 
 ---
 
-- Command: removeallroles
+- Command: **removeallroles**
 - Aliases: rar
 - Description: Removes all roles from the specified user that are below the bot and the user who used the command.
 - Requires: Manage Roles
@@ -1540,7 +1659,7 @@ Use `Ctrl + F` on your browser to look for a command.
 
 ---
 
-- Command: removerole
+- Command: **removerole**
 - Aliases: rr
 - Description: Removes a role from the specified user.
 - Requires: Manage Roles
@@ -1551,7 +1670,7 @@ Use `Ctrl + F` on your browser to look for a command.
 
 ---
 
-- Command: renamechannel
+- Command: **renamechannel**
 - Aliases: rch
 - Description: Renames a Discord channel.
 - Requires: Manage Channels, Manage Threads
@@ -1562,7 +1681,7 @@ Use `Ctrl + F` on your browser to look for a command.
 
 ---
 
-- Command: renamerole
+- Command: **renamerole**
 - Aliases: renr
 - Description: Renames a Discord role.
 - Requires: Manage Roles
@@ -1573,7 +1692,7 @@ Use `Ctrl + F` on your browser to look for a command.
 
 ---
 
-- Command: repeat here
+- Command: **repeat here**
 - Description: Creates a repeater in the current channel. Specifying a time interval creates a repeater that triggers periodically over time whereas specifying a time of day creates a repeater that triggers once a day at the specified time.
 - Requires: Manage Messages
 - Arguments:
@@ -1586,7 +1705,7 @@ Use `Ctrl + F` on your browser to look for a command.
 
 ---
 
-- Command: repeat channel
+- Command: **repeat channel**
 - Description: Creates a repeater in the specified channel. Specifying a time interval creates a repeater that triggers periodically over time whereas specifying a time of day creates a repeater that triggers once a day at the specified time.
 - Requires: Manage Messages
 - Arguments:
@@ -1601,7 +1720,7 @@ Use `Ctrl + F` on your browser to look for a command.
 
 ---
 
-- Command: repeat remove
+- Command: **repeat remove**
 - Aliases: rm
 - Description: Removes the repeater with the specified ID.
 - Requires: Manage Messages
@@ -1611,13 +1730,13 @@ Use `Ctrl + F` on your browser to look for a command.
 
 ---
 
-- Command: repeat clear
+- Command: **repeat clear**
 - Description: Removes all repeaters from this server.
 - Requires: Manage Messages
 
 ---
 
-- Command: repeat info
+- Command: **repeat info**
 - Description: Shows detailed information about the repeater with the specified ID.
 - Requires: Manage Messages
 - Arguments:
@@ -1626,20 +1745,20 @@ Use `Ctrl + F` on your browser to look for a command.
 
 ---
 
-- Command: repeat list
+- Command: **repeat list**
 - Aliases: show
 - Description: Lists all repeaters in this server.
 - Requires: Manage Messages
 
 ---
 
-- Command: restart
+- Command: **restart**
 - Description: Restarts the bot.
 - Requires: Bot Ownership
 
 ---
 
-- Command: rolecolor
+- Command: **rolecolor**
 - Aliases: rcolor
 - Description: Sets the color of a role. Provide no color to see the current color of the specified role.
 - Arguments:
@@ -1649,7 +1768,7 @@ Use `Ctrl + F` on your browser to look for a command.
 
 ---
 
-- Command: rolehoist
+- Command: **rolehoist**
 - Aliases: hoistrole, rh
 - Description: Toggles the display of the specified role on the sidebar.
 - Requires: Manage Roles
@@ -1659,7 +1778,7 @@ Use `Ctrl + F` on your browser to look for a command.
 
 ---
 
-- Command: roleid
+- Command: **roleid**
 - Aliases: rid
 - Description: Shows the ID of the specified role.
 - Arguments:
@@ -1668,7 +1787,7 @@ Use `Ctrl + F` on your browser to look for a command.
 
 ---
 
-- Command: sanitizedname
+- Command: **sanitizedname**
 - Aliases: sanitizednick
 - Description: Sets the nickname to be assigned to users who have special characters at the beginning of their name. Providing no parameter to sanitize the original nickname.
 - Requires: Manage Nicknames, Manage Server
@@ -1678,15 +1797,15 @@ Use `Ctrl + F` on your browser to look for a command.
 
 ---
 
-- Command: sanitizenames
+- Command: **sanitizenames**
 - Aliases: sanitizenicks
 - Description: Toggles whether nicknames should have special characters removed from the beginning.
 - Requires: Manage Nicknames, Manage Server
 
 ---
 
-- Command: savechat
-- Description: Saves the last messages sent in a text channel to a file. Bot messages are ignored. Users with no bot ownership are limited to 100 messages. Provide no paraameters to save the last 100 messages from the current channel.
+- Command: **savechat**
+- Description: Saves the last messages sent in a text channel to a file. Bot messages are ignored. Users with no bot ownership are limited to 100 messages. Provide no parameters to save the last 100 messages from the current channel.
 - Requires: Manage Server
 - Arguments:
 	> channel: (Optional) ID or mention to a Discord channel.
@@ -1695,8 +1814,8 @@ Use `Ctrl + F` on your browser to look for a command.
 
 ---
 
-- Command: say
-- Description: Sends a message to the specified channel. If the channel is omitted, the message is sent to the current channel.
+- Command: **say**
+- Description: Sends a message to the specified channel. If the channel is omitted, the message is sent to the current channel. It accepts `.txt` attachments for messages that are too long to type on Discord.
 - Requires: Manage Messages
 - Arguments:
 	> channel: ID or mention to a Discord channel.
@@ -1705,7 +1824,7 @@ Use `Ctrl + F` on your browser to look for a command.
 
 ---
 
-- Command: search
+- Command: **search**
 - Description: Searches for a command with the specified keyword.
 - Arguments:
 	> keyword: The term to search for.
@@ -1713,7 +1832,7 @@ Use `Ctrl + F` on your browser to look for a command.
 
 ---
 
-- Command: senddirectmessage
+- Command: **senddirectmessage**
 - Aliases: senddm
 - Description: Sends a direct message to the specified user.
 - Requires: Bot Ownership
@@ -1724,7 +1843,7 @@ Use `Ctrl + F` on your browser to look for a command.
 
 ---
 
-- Command: sendmessage
+- Command: **sendmessage**
 - Aliases: send
 - Description: Sends a message to the specified Discord channel.
 - Requires: Bot Ownership
@@ -1735,13 +1854,13 @@ Use `Ctrl + F` on your browser to look for a command.
 
 ---
 
-- Command: serverconfig embed
+- Command: **serverconfig embed**
 - Description: Toggles usage of embeds for bot responses on this server.
 - Requires: Manage Server
 
 ---
 
-- Command: serverconfig okcolor
+- Command: **serverconfig okcolor**
 - Description: Sets the color used on embeds for this server.
 - Requires: Manage Server
 - Arguments:
@@ -1750,7 +1869,7 @@ Use `Ctrl + F` on your browser to look for a command.
 
 ---
 
-- Command: serverconfig errorcolor
+- Command: **serverconfig errorcolor**
 - Description: Sets the color used on embeds that return an error message on this server.
 - Requires: Manage Server
 - Arguments:
@@ -1759,7 +1878,7 @@ Use `Ctrl + F` on your browser to look for a command.
 
 ---
 
-- Command: serverconfig timeout
+- Command: **serverconfig timeout**
 - Description: Sets how long the bot should wait for user response on interactive commands, in seconds. Provide no parameter to reset it back to default.
 - Requires: Manage Server
 - Arguments:
@@ -1768,14 +1887,14 @@ Use `Ctrl + F` on your browser to look for a command.
 
 ---
 
-- Command: serverconfig permissivemention
+- Command: **serverconfig permissivemention**
 - Aliases: rolemention
 - Description: Toggles whether users can ping roles through the bot based solely on their position in the role hierarchy. Caution: depending on how the server permissions are set up, enabling this setting may enable role ping abuse.
 - Requires: Manage Roles, Manage Server
 
 ---
 
-- Command: serverconfig locale
+- Command: **serverconfig locale**
 - Aliases: language, languages
 - Description: Changes the language the bot should use in this server. Provide no parameter to see the list of available languages.
 - Requires: Manage Server
@@ -1785,7 +1904,7 @@ Use `Ctrl + F` on your browser to look for a command.
 
 ---
 
-- Command: serverconfig timezone
+- Command: **serverconfig timezone**
 - Description: Sets this server's time zone.
 - Requires: Manage Server
 - Arguments:
@@ -1794,7 +1913,7 @@ Use `Ctrl + F` on your browser to look for a command.
 
 ---
 
-- Command: serverconfig bantemplate
+- Command: **serverconfig bantemplate**
 - Description: Sets a customized notification message to be sent to users when they are banned from the server. Provide no parameter to receive the current ban template in direct message.
 - Requires: Ban Members, Manage Server
 - Arguments:
@@ -1803,13 +1922,13 @@ Use `Ctrl + F` on your browser to look for a command.
 
 ---
 
-- Command: serverconfig bantemplateclear
+- Command: **serverconfig bantemplateclear**
 - Description: Sets the notification message for banned users to the default.
 - Requires: Manage Server
 
 ---
 
-- Command: serverconfig joinrole
+- Command: **serverconfig joinrole**
 - Aliases: jr
 - Description: Adds or removes a role to the list of roles that should be automatically assigned to a user when they join the server. Maximum of 3 roles per server. Provide no parameter to see the list of join roles.
 - Requires: Manage Roles, Manage Server
@@ -1819,30 +1938,30 @@ Use `Ctrl + F` on your browser to look for a command.
 
 ---
 
-- Command: serverconfig ignoreglobaltags
+- Command: **serverconfig ignoreglobaltags**
 - Description: Toggles whether global tags are allowed to be executed in this server.
 - Requires: Manage Server
 
 ---
 
-- Command: serverconfig basetagpermission
+- Command: **serverconfig basetagpermission**
 - Aliases: mintagperm
 - Description: Sets the minimum permissions required for a user to use a tag in this server.
 - Requires: Manage Server
 - Arguments:
-	> permissions: Discord [permissions](https://github.com/Kaoticz/AkkoBot/wiki/Permissions), wrapped around quotation marks and separated by space.
+	> permissions: Discord [permissions](https://github.com/Akko-Bot/AkkoBot/wiki/Permissions), wrapped around quotation marks and separated by space.
 
 
 ---
 
-- Command: serverconfig list
+- Command: **serverconfig list**
 - Aliases: show
 - Description: Shows the server's current settings.
 - Requires: Manage Server
 
 ---
 
-- Command: serverconfig delmsgoncmd ignore
+- Command: **serverconfig delmsgoncmd ignore**
 - Description: Adds users, channels or roles to the list of ignored IDs.
 - Requires: Manage Server
 - Arguments:
@@ -1857,38 +1976,38 @@ Use `Ctrl + F` on your browser to look for a command.
 
 ---
 
-- Command: serverconfig delmsgoncmd clearignored
+- Command: **serverconfig delmsgoncmd clearignored**
 - Description: Clears the list of ignored IDs.
 - Requires: Manage Server
 
 ---
 
-- Command: serverconfig delmsgoncmd listignored
+- Command: **serverconfig delmsgoncmd listignored**
 - Aliases: list, show
 - Description: Lists the ignored IDs.
 - Requires: Manage Server
 
 ---
 
-- Command: serverconfig delmsgoncmd invert
+- Command: **serverconfig delmsgoncmd invert**
 - Description: Toggles automatic deletion of command messages.
 - Requires: Manage Server
 
 ---
 
-- Command: serverid
+- Command: **serverid**
 - Aliases: sid
 - Description: Shows the ID of the current Discord server.
 
 ---
 
-- Command: serverinfo
+- Command: **serverinfo**
 - Aliases: sinfo
 - Description: Shows basic information about the current Discord server.
 
 ---
 
-- Command: setavatar
+- Command: **setavatar**
 - Description: Sets a new avatar for the bot. Avatar can be provided either through a direct link or as an attachment on the command message. Provide no avatar to set it to the default.
 - Requires: Bot Ownership
 - Arguments:
@@ -1897,13 +2016,13 @@ Use `Ctrl + F` on your browser to look for a command.
 
 ---
 
-- Command: setname
+- Command: **setname**
 - Description: 
 - Requires: Bot Ownership
 
 ---
 
-- Command: setnickname
+- Command: **setnickname**
 - Aliases: setnick
 - Description: Sets the nickname of a user. Provide no user to set the bot's nickname. Provide no nickname to remove it.
 - Requires: Manage Nicknames
@@ -1914,7 +2033,7 @@ Use `Ctrl + F` on your browser to look for a command.
 
 ---
 
-- Command: setrole
+- Command: **setrole**
 - Aliases: sr
 - Description: Adds a role to the specified user.
 - Requires: Manage Roles
@@ -1925,7 +2044,7 @@ Use `Ctrl + F` on your browser to look for a command.
 
 ---
 
-- Command: settopic
+- Command: **settopic**
 - Aliases: st
 - Description: Sets the topic for the current text channel.
 - Requires: Manage Channels, Manage Threads
@@ -1935,25 +2054,25 @@ Use `Ctrl + F` on your browser to look for a command.
 
 ---
 
-- Command: shardstats
+- Command: **shardstats**
 - Description: Shows the amount of servers being serviced by each shard.
 
 ---
 
-- Command: shutdown
+- Command: **shutdown**
 - Aliases: die
 - Description: Shuts the bot down.
 - Requires: Bot Ownership
 
 ---
 
-- Command: slowmode
+- Command: **slowmode**
 - Description: Sets how frequently users are allowed to send messages in this text channel. Provide no parameter to disable.
 - Requires: Manage Channels, Manage Threads
 
 ---
 
-- Command: softban
+- Command: **softban**
 - Aliases: sb
 - Description: Kicks a user from the server and deletes their messages.
 - Requires: Kick Members
@@ -1965,13 +2084,13 @@ Use `Ctrl + F` on your browser to look for a command.
 
 ---
 
-- Command: stats
+- Command: **stats**
 - Aliases: uptime
 - Description: Shows some statistics about the bot.
 
 ---
 
-- Command: sudo
+- Command: **sudo**
 - Description: Executes a command as the specified user.
 - Requires: Bot Ownership
 - Arguments:
@@ -1981,7 +2100,7 @@ Use `Ctrl + F` on your browser to look for a command.
 
 ---
 
-- Command: tag add
+- Command: **tag add**
 - Description: Creates a tag with the specified trigger and response.
 - Requires: Manage Messages
 - Arguments:
@@ -1991,7 +2110,7 @@ Use `Ctrl + F` on your browser to look for a command.
 
 ---
 
-- Command: tag react
+- Command: **tag react**
 - Aliases: emoji
 - Description: Creates a tag with the specified trigger and reaction emoji.
 - Requires: Manage Messages
@@ -2002,7 +2121,7 @@ Use `Ctrl + F` on your browser to look for a command.
 
 ---
 
-- Command: tag remove
+- Command: **tag remove**
 - Aliases: rm
 - Description: Removes the tag with the specified ID.
 - Requires: Manage Messages
@@ -2012,7 +2131,7 @@ Use `Ctrl + F` on your browser to look for a command.
 
 ---
 
-- Command: tag addignore
+- Command: **tag addignore**
 - Description: Adds a user, channel and/or role IDs to the list of ignored IDs for the specified tag.
 - Requires: Manage Server, Manage Messages
 - Arguments:
@@ -2022,7 +2141,7 @@ Use `Ctrl + F` on your browser to look for a command.
 
 ---
 
-- Command: tag removeignore
+- Command: **tag removeignore**
 - Aliases: rmignore
 - Description: Removes a user, channel and/or role IDs from the list of ignored IDs for the specified tag.
 - Requires: Manage Server, Manage Messages
@@ -2033,7 +2152,7 @@ Use `Ctrl + F` on your browser to look for a command.
 
 ---
 
-- Command: tag editresponse
+- Command: **tag editresponse**
 - Aliases: response, er
 - Description: Edits the response of the specified tag.
 - Requires: Manage Server, Manage Messages
@@ -2044,7 +2163,7 @@ Use `Ctrl + F` on your browser to look for a command.
 
 ---
 
-- Command: tag edittrigger
+- Command: **tag edittrigger**
 - Aliases: trigger, et
 - Description: Edits the trigger of the specified tag.
 - Requires: Manage Server, Manage Messages
@@ -2055,7 +2174,7 @@ Use `Ctrl + F` on your browser to look for a command.
 
 ---
 
-- Command: tag editbehavior
+- Command: **tag editbehavior**
 - Aliases: behavior, eb
 - Description: Toggles the behavior the specified tag should present when a user triggers it. Possible values are `Delete`, `Anywhere`, `DirectMessage` and `SanitizeRole`.
 - Requires: Manage Server, Manage Messages
@@ -2066,18 +2185,18 @@ Use `Ctrl + F` on your browser to look for a command.
 
 ---
 
-- Command: tag permission
+- Command: **tag permission**
 - Aliases: perms, perm
 - Description: Toggles the permission required for the user to execute the specified tag. Permissions can be stacked.
 - Requires: Manage Server, Manage Messages
 - Arguments:
 	> tagId: An integer number higher or equal to zero.
-	> permission: A Discord [permission](https://github.com/Kaoticz/AkkoBot/wiki/Permissions), wrapped around quotation marks.
+	> permission: A Discord [permission](https://github.com/Akko-Bot/AkkoBot/wiki/Permissions), wrapped around quotation marks.
 
 
 ---
 
-- Command: tag info
+- Command: **tag info**
 - Description: Shows information about the specified tag.
 - Arguments:
 	> tagId: An integer number higher or equal to zero.
@@ -2085,7 +2204,25 @@ Use `Ctrl + F` on your browser to look for a command.
 
 ---
 
-- Command: tag clear
+- Command: **tag export**
+- Description: Exports tags from the current server to a text file. Use it in direct message to export global tags. Provide no parameter to export all tags.
+- Requires: Manage Server
+- Arguments:
+	> tagIds: Multiple tag IDs, separated by space.
+
+
+---
+
+- Command: **tag import**
+- Description: Imports all specified tags to the current server. Use it in direct message to import as global tags. Provide no parameter to import from attachments.
+- Requires: Manage Server
+- Arguments:
+	> tags: (Optional) The exported tags.
+
+
+---
+
+- Command: **tag clear**
 - Description: Removes all tags that meet the specified criteria. Provide no parameter to remove all tags from this server. Use this command in direct message to remove global tags.
 - Requires: Manage Server, Manage Messages
 - Arguments:
@@ -2101,7 +2238,7 @@ Use `Ctrl + F` on your browser to look for a command.
 
 ---
 
-- Command: tag clearold
+- Command: **tag clearold**
 - Description: Removes all tags from the bot that haven't been used in a while.
 - Requires: Bot Ownership
 - Arguments:
@@ -2110,7 +2247,7 @@ Use `Ctrl + F` on your browser to look for a command.
 
 ---
 
-- Command: tag list
+- Command: **tag list**
 - Aliases: show
 - Description: Lists the tags available in this server according to the specified criteria. Use this command in direct message to list global tags.
 - Arguments:
@@ -2124,7 +2261,7 @@ Use `Ctrl + F` on your browser to look for a command.
 
 ---
 
-- Command: tag search
+- Command: **tag search**
 - Description: Searches for tags that contain the specified keyword in its response.
 - Arguments:
 	> keyword: Any text present in the tag's response.
@@ -2135,7 +2272,7 @@ Use `Ctrl + F` on your browser to look for a command.
 
 ---
 
-- Command: timedban
+- Command: **timedban**
 - Aliases: tb
 - Description: Temporarily bans a user from the server.
 - Requires: Ban Members
@@ -2147,17 +2284,17 @@ Use `Ctrl + F` on your browser to look for a command.
 
 ---
 
-- Command: timezone
+- Command: **timezone**
 - Description: Shows the time zone used in this server.
 
 ---
 
-- Command: timezones
+- Command: **timezones**
 - Description: Lists all time zones available to the bot.
 
 ---
 
-- Command: unban
+- Command: **unban**
 - Description: Unbans a user from the server.
 - Requires: Ban Members
 - Arguments:
@@ -2167,7 +2304,7 @@ Use `Ctrl + F` on your browser to look for a command.
 
 ---
 
-- Command: undeafen
+- Command: **undeafen**
 - Aliases: undeaf
 - Description: Removes server deafening from a user.
 - Requires: Deafen Members
@@ -2178,14 +2315,14 @@ Use `Ctrl + F` on your browser to look for a command.
 
 ---
 
-- Command: unlockchannel
+- Command: **unlockchannel**
 - Aliases: release, unlock
 - Description: Unlocks the current channel so users can send messages again.
 - Requires: Manage Channels
 
 ---
 
-- Command: unmute
+- Command: **unmute**
 - Description: Unmutes a user from text and voice channels.
 - Requires: Mute Members
 - Arguments:
@@ -2195,7 +2332,7 @@ Use `Ctrl + F` on your browser to look for a command.
 
 ---
 
-- Command: userid
+- Command: **userid**
 - Aliases: uid
 - Description: Shows the ID of the specified user. Provide no parameter to show the ID of the current user.
 - Arguments:
@@ -2204,7 +2341,7 @@ Use `Ctrl + F` on your browser to look for a command.
 
 ---
 
-- Command: userinfo
+- Command: **userinfo**
 - Aliases: uinfo
 - Description: Shows basic information about the specified Discord user. Provide no parameter to show information about yourself.
 - Arguments:
@@ -2213,7 +2350,7 @@ Use `Ctrl + F` on your browser to look for a command.
 
 ---
 
-- Command: voicemute
+- Command: **voicemute**
 - Description: Server mutes a user, preventing them from speaking in voice channels.
 - Requires: Mute Members
 - Arguments:
@@ -2223,7 +2360,7 @@ Use `Ctrl + F` on your browser to look for a command.
 
 ---
 
-- Command: voicerole add
+- Command: **voicerole add**
 - Description: Adds a role to the specified voice channel. You can omit the channel if you are connected to it. Users who join the channel will automatically be assigned the specified role.
 - Requires: Manage Channels, Manage Roles
 - Arguments:
@@ -2233,7 +2370,7 @@ Use `Ctrl + F` on your browser to look for a command.
 
 ---
 
-- Command: voicerole remove
+- Command: **voicerole remove**
 - Aliases: rm
 - Description: Removes a role from the specified voice channel. You can omit the channel if you are connected to it.
 - Requires: Manage Channels, Manage Roles
@@ -2244,7 +2381,7 @@ Use `Ctrl + F` on your browser to look for a command.
 
 ---
 
-- Command: voicerole removeall
+- Command: **voicerole removeall**
 - Aliases: rmall
 - Description: Removes all roles from the specified voice channel. You can omit the channel if you are connected to it.
 - Requires: Manage Channels, Manage Roles
@@ -2254,14 +2391,14 @@ Use `Ctrl + F` on your browser to look for a command.
 
 ---
 
-- Command: voicerole list
+- Command: **voicerole list**
 - Aliases: show
 - Description: Lists all voice roles in this Discord server.
 - Requires: Manage Channels, Manage Roles
 
 ---
 
-- Command: voiceunmute
+- Command: **voiceunmute**
 - Description: Server unmutes a user, allowing them to speak in voice channels.
 - Requires: Mute Members
 - Arguments:
@@ -2271,7 +2408,7 @@ Use `Ctrl + F` on your browser to look for a command.
 
 ---
 
-- Command: warn
+- Command: **warn**
 - Description: Warns a user.
 - Requires: Kick Members
 - Arguments:
@@ -2281,7 +2418,7 @@ Use `Ctrl + F` on your browser to look for a command.
 
 ---
 
-- Command: warnclear
+- Command: **warnclear**
 - Aliases: warnc
 - Description: Clears all notices and warnings from a user or a specific one if the ID is provided.
 - Requires: Kick Members
@@ -2292,7 +2429,7 @@ Use `Ctrl + F` on your browser to look for a command.
 
 ---
 
-- Command: warnexpire
+- Command: **warnexpire**
 - Aliases: warne
 - Description: Sets for how long warnings should last before being automatically removed. Set it to __0d__ to disable automatic deletion.
 - Requires: Manage Server
@@ -2302,7 +2439,7 @@ Use `Ctrl + F` on your browser to look for a command.
 
 ---
 
-- Command: warnpunishment
+- Command: **warnpunishment**
 - Aliases: warnp
 - Description: Sets an automatic punishment to be applied on a user that reaches a certain amount of warnings. Omit the punishment to remove it. The valid punishments are: __Mute__, __Kick__, __Softban__, __Ban__, __AddRole__ and __RemoveRole__.
 - Requires: Manage Server
@@ -2317,6 +2454,6 @@ Use `Ctrl + F` on your browser to look for a command.
 
 ---
 
-- Command: warnpunishmentlist
+- Command: **warnpunishmentlist**
 - Aliases: warnpl
 - Description: Shows the punishments enabled for this server.
