@@ -38,6 +38,7 @@ There are two ways of installing PostgreSQL on a Macintosh, the first one being 
 	- `/bin/bash -c "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/HEAD/install.sh)"`
 	- Input your user password and hit `Enter`. When it asks for confirmation, hit `Enter` again.
 	- Wait for it to finish installing (it takes a while).
+		- (Optional) Once it finishes installing, install Cakebrew by running `brew install cakebrew --cask` to have an easy way to manage your brew packages.
 - Now we will use Homebrew to install PostgreSQL. Run the following command:
 	- `brew install postgresql`
 - Then make PostgreSQL start automatically when you turn on your computer:
