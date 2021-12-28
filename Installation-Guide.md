@@ -135,7 +135,7 @@ database:
 [DeveloperScope]: https://i.imgur.com/YC1ipBl.png
 [DeveloperPermissions]: https://i.imgur.com/BnUbEx1.png
 [DeveloperInvite]: https://i.imgur.com/ZPYeEsm.png
-[Releases]: ../AkkoBot/releases
+[Releases]: ../releases
 [DevPortal]: https://discord.com/developers/applications
 [HowToIdMention]: https://i.imgur.com/hbeSkXk.gif
 [DevModeOption]: https://i.imgur.com/BtCSdqe.png
