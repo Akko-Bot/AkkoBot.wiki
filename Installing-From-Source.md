@@ -18,7 +18,7 @@
 
 ## Installation
 - Clone the repository by running the following command on your terminal:
-	- `git clone https://github.com/Kaoticz/AkkoBot.git`
+	- `git clone https://github.com/Akko-Bot/AkkoBot.git`
 - Navigate to the primary project:
 	- `cd AkkoBot/AkkoBot`
 - Use `dotnet publish -c Release` to compile Akko. There are [several compilation flags][DotnetPublish] you can use to customize the build to your needs.
