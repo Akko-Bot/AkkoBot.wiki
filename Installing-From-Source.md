@@ -11,8 +11,6 @@
 ## Setup
 - If you still don't have a bot account set up on Discord, follow the [Discord Setup][Discord-Setup] section of the regular guide, then return here.
 - Install the latest [.NET SDK][Dotnet].
-	- Once it's installed, use the following command to add the nightly packages for DSharpPlus. This is a one-time procedure.
-	- `dotnet nuget add source https://nuget.emzi0767.com/api/v3/index.json -n "DSharpPlus Nightly"`
 - Install [Git].
 - Install [PostgreSQL][PostgreSQL-Guide].
 
