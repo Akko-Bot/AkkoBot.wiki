@@ -116,3 +116,4 @@ Placeholders are predefined snippets of text enclosed within curly brackets `{}`
 | `{rng(x, y)}`			| A random number between x and y												| x and y: 32-bit integers	|
 | `{choose(x, y, z)}`	| Picks a random element from the given selection. Supports multiple arguments. | Anything					|
 | `{cmd.argument(x)}`	| The __xth__ argument of the current command									| x: A 32-bit integer		|
+| `{hash(x)}`       	| The numeric hash of x.                       									| x: Text              		|
