@@ -47,9 +47,47 @@ Use `Ctrl + F` on your browser to look for a command.
 
 ---
 
+- Command: **antiphishing toggle**
+- Description: Toggles the anti-phishing filter for the current server.
+- Requires: Manage Server
+
+---
+
+- Command: **antiphishing punishment**
+- Aliases: punish
+- Description: Sets the punishment to be automatically applied to users who send phishing links. Possible punishments are `Mute`, `Kick`, `Softban`, and `Ban`. Provide no parameter to remove the punishment.
+- Arguments:
+	> punishmentType: (Optional) The type of punishment to be applied.
+
+
+---
+
+- Command: **antiphishing ignore**
+- Description: Adds users, channels, or roles to the list of ignored IDs, making them immute to the anti-phishing filter.
+- Arguments:
+	> snowflakes: ID or mention to one or multiple Discord users, channels, and/or roles, separated by space.
+
+
+---
+
+- Command: **antiphishing list**
+- Description: Lists the anti-phishing settings for this server.
+
+---
+
+- Command: **archivethreads**
+- Aliases: ath
+- Description: Archives all threads under the specified channel.
+- Requires: Manage Channels, Manage Threads
+- Arguments:
+	> channel: ID or mention to a Discord channel.
+
+
+---
+
 - Command: **autocommand addscheduled**
-- Description: Adds an autocommand that expires after it is triggered.
-- Requires: Bot Ownership
+- Description: Adds an autocommand that expires after it is triggered. Limited to 5 per server.
+- Requires: Manage Server
 - Arguments:
 	> time: Time until the command activation.
 	> command: A valid command.
@@ -58,8 +96,8 @@ Use `Ctrl + F` on your browser to look for a command.
 ---
 
 - Command: **autocommand addrepeated**
-- Description: Adds an autocommand that executes indefinitely at the specified interval.
-- Requires: Bot Ownership
+- Description: Adds an autocommand that executes indefinitely at the specified interval. Limited to 5 per server.
+- Requires: Manage Server
 - Arguments:
 	> time: Time until the command activation.
 	> command: A valid command.
@@ -69,7 +107,7 @@ Use `Ctrl + F` on your browser to look for a command.
 
 - Command: **autocommand addstartup**
 - Description: Adds an autocommand that executes as soon as the bot connects to Discord.
-- Requires: Bot Ownership
+- Requires: Bot Ownership, Manage Server
 - Arguments:
 	> command: A valid command.
 
@@ -79,7 +117,7 @@ Use `Ctrl + F` on your browser to look for a command.
 - Command: **autocommand remove**
 - Aliases: rm
 - Description: Removes an autocommand with the specified ID.
-- Requires: Bot Ownership
+- Requires: Manage Server
 - Arguments:
 	> id: The ID of the autocommand.
 
@@ -89,7 +127,7 @@ Use `Ctrl + F` on your browser to look for a command.
 - Command: **autocommand list**
 - Aliases: show
 - Description: Lists all autocommands you have created.
-- Requires: Bot Ownership
+- Requires: Manage Server
 
 ---
 
@@ -115,7 +153,7 @@ Use `Ctrl + F` on your browser to look for a command.
 
 	> role: ID or mention to a Discord role.
 
-	> ids: Multiple valid Discord IDs.
+	> ids: ID or mention to one or multiple Discord users, channels, and/or roles, separated by space.
 
 
 ---
@@ -516,6 +554,16 @@ Use `Ctrl + F` on your browser to look for a command.
 
 	> channel: (Optional) ID or mention to a Discord channel.
 	> user: (Optional) ID or mention to a Discord user.
+
+
+---
+
+- Command: **clearthreads**
+- Aliases: cth
+- Description: Deletes all threads under the specified channel.
+- Requires: Manage Channels, Manage Threads
+- Arguments:
+	> channel: ID or mention to a Discord channel.
 
 
 ---
@@ -980,7 +1028,7 @@ Use `Ctrl + F` on your browser to look for a command.
 - Description: Adds a user, channel and/or role IDs to the list of ignored IDs, disabling the word filter for them.
 - Requires: Manage Server
 - Arguments:
-	> ids: User, channel and/or role IDs, separated by space.
+	> ids: ID or mention to one or multiple Discord users, channels, and/or roles, separated by space.
 
 
 ---
@@ -990,7 +1038,7 @@ Use `Ctrl + F` on your browser to look for a command.
 - Description: Removes a user, channel and/or role IDs from the list of ignored IDs.
 - Requires: Manage Server
 - Arguments:
-	> ids: User, channel and/or role IDs, separated by space.
+	> ids: ID or mention to one or multiple Discord users, channels, and/or roles, separated by space.
 
 
 ---
@@ -1109,7 +1157,7 @@ Use `Ctrl + F` on your browser to look for a command.
 - Command: **inrole**
 - Description: Lists all users on this server with the specified role.
 - Arguments:
-	> role: ID or mention to a Discord role.
+	> role: (Optional) ID or mention to a Discord role.
 
 
 ---
@@ -1254,6 +1302,24 @@ Use `Ctrl + F` on your browser to look for a command.
 
 ---
 
+- Command: **massban**
+- Description: Bans multiple users from the server.
+- Requires: Ban Members
+- Arguments:
+	> userIds: Multiple valid user IDs.
+
+
+---
+
+- Command: **massunban**
+- Description: Unbans multiple users from the server.
+- Requires: Ban Members
+- Arguments:
+	> userIds: Multiple valid user IDs.
+
+
+---
+
 - Command: **modlog**
 - Description: Shows notices and infractions of a user.
 - Requires: Kick Members
@@ -1348,6 +1414,14 @@ Use `Ctrl + F` on your browser to look for a command.
 	> user: ID or mention to a Discord user.
 	> time: (Optional) For how long the user should remain muted. Default is __1h__.
 	> reason: (Optional) The reason for the punishment.
+
+
+---
+
+- Command: **norole**
+- Description: Lists all users on this server without the specified role.
+- Arguments:
+	> role: (Optional) ID or mention to a Discord role.
 
 
 ---
@@ -1522,9 +1596,11 @@ Use `Ctrl + F` on your browser to look for a command.
 
 - Command: **prune**
 - Aliases: clear
-- Description: Deletes the last `x` messages from this channel. Specify a user to only delete their lastest messages from this channel. Defaults to 50.
+- Description: Deletes the specified message or the last `x` messages from this channel. Specify a user to only delete their lastest messages from this channel. Defaults to 50.
 - Requires: Manage Messages
 - Arguments:
+	> message: ID or URL to a Discord message.
+
 	> user: (Optional) ID or mention to a Discord user.
 	> amount: (Optional) An integer number.
 	> options: (Optional) `-s` or `--safe` to prevent deletion of pinned messages.
@@ -1962,7 +2038,7 @@ Use `Ctrl + F` on your browser to look for a command.
 ---
 
 - Command: **serverconfig delmsgoncmd ignore**
-- Description: Adds users, channels or roles to the list of ignored IDs.
+- Description: Adds users, channels, or roles to the list of ignored IDs.
 - Requires: Manage Server
 - Arguments:
 	> user: ID or mention to a Discord user.
@@ -1971,7 +2047,7 @@ Use `Ctrl + F` on your browser to look for a command.
 
 	> role: ID or mention to a Discord role.
 
-	> ids: User, channel and/or role IDs, separated by space.
+	> ids: ID or mention to one or multiple Discord users, channels, and/or roles, separated by space.
 
 
 ---
@@ -2136,7 +2212,7 @@ Use `Ctrl + F` on your browser to look for a command.
 - Requires: Manage Server, Manage Messages
 - Arguments:
 	> tagId: An integer number higher or equal to zero.
-	> ids: Multiple valid Discord IDs.
+	> ids: ID or mention to one or multiple Discord users, channels, and/or roles, separated by space.
 
 
 ---
@@ -2147,7 +2223,7 @@ Use `Ctrl + F` on your browser to look for a command.
 - Requires: Manage Server, Manage Messages
 - Arguments:
 	> tagId: An integer number higher or equal to zero.
-	> ids: Multiple valid Discord IDs.
+	> ids: ID or mention to one or multiple Discord users, channels, and/or roles, separated by space.
 
 
 ---
@@ -2279,6 +2355,16 @@ Use `Ctrl + F` on your browser to look for a command.
 - Arguments:
 	> user: ID or mention to a Discord user.
 	> time: For how long the user should remain banned.
+	> reason: (Optional) The reason for the punishment.
+
+
+---
+
+- Command: **timeout**
+- Description: Times out a user, rendering them unable to send messages in text channels, react to messages, or speak in voice channels.
+- Arguments:
+	> time: For how long the user should remain muted. Default is __1h__.
+	> user: ID or mention to a Discord user.
 	> reason: (Optional) The reason for the punishment.
 
 
