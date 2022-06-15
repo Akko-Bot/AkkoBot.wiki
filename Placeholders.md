@@ -29,6 +29,10 @@ Placeholders are predefined snippets of text enclosed within curly brackets `{}`
 | `{server.id}` 			| The ID of the current server 						|
 | `{server.name}` 			| The name of the current server 					|
 | `{server.members}` 		| The amount of users in the current server 		|
+| `{server.avatar}`			| The server's icon									|
+| `{server.banner}`			| The server's banner								|
+| `{server.splash}`			| The server's splash								|
+| `{server.discoverysplash}`| The server's discovery splash						|
 | `{server.creationdate}`	| The date the current server was created			|
 | `{server.boosters}` 		| The amount of nitro boosts the current server has |
 | `{server.boostlevel}` 	| The boost level of the current server 			|
